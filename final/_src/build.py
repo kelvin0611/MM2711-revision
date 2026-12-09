@@ -1,6 +1,7 @@
 from pathlib import Path
 from html import escape as esc
 import re,json,collections
+from visuals import visual_topics
 from enhance import (MC_CARD, GUIDES, topic_page, quiz_data, fold_images, revised_mock,
                      review_prediction, overview_extra, mc_item, RESEARCH_MC)
 
@@ -83,23 +84,9 @@ index=(FRAG/'index-base.html').read_text().replace('79 個','80 個').replace('7
 index=index.replace('<section id="prediction">',review_prediction()+'<section id="prediction">')
 index=index.replace('老師 R29–31 提供 macro essay 示範；同期最近卷幾乎同題','老師以舊題示範答法並話示例不原題再出；保留六項概念，改練 micro／macro case')
 index=index.replace('老師 R29–31 提供 macro essay 示範','老師口頭 Review 示範 macro essay')
-visual_topics = [
- (1, 'need-want-demand', 'Need／Want／Demand'),
- (2, 'bcg-matrix', 'BCG 四格'),
- (3, 'micro-macro', 'Micro／Macro environment'),
- (4, 'buying-behaviour', '四類購買行為'),
- (5, 'rebuy-situations', '三類 B2B 採購'),
- (7, 'stdp', 'STDP 四步'),
- (8, 'service-traits', '服務四特徵'),
- (8, 'plc-curve', 'Product Life Cycle'),
- (9, 'communication', '傳訊流程'),
- (10, 'pricing-boundaries', '價格下限與上限'),
- (11, 'distribution', 'Direct／Indirect channel'),
- (13, 'research', 'Research 方法與資料'),
-]
 visual_links = ''.join(
  f'<li><a href="{week_page[week]}#visual-{slug}">W{week} · {esc(label)}</a></li>'
- for week, slug, label in visual_topics)
+ for week, slug, label in visual_topics())
 visual_index = ('<section id="visual-notes" class="no-track"><h2>圖解速溫</h2>'
                 '<ul class="visual-links">' + visual_links + '</ul></section>')
 index = index.replace('<section id="prediction">', visual_index + '<section id="prediction">', 1)

@@ -107,7 +107,7 @@ def matrix(key, title, columns, rowlabels, cells, desc):
         y=91+87*row
         elements += [
             rect(x,y,169,76,COLORS[i]),
-            icon(pict,x+143,y+19,.75),
+            icon(pict,x+143,y+16,.75),
             text(x+10,y+35,label,size=14 if len(label)>20 else 16,weight=750),
             text(x+10,y+57,detail,size=13,fill=MUTED),
         ]
@@ -204,14 +204,130 @@ def research():
     return stack("research-methods","研究選擇：資料同方法分開諗",cards,connected=False)
 
 
+def buyer_journeys():
+    buying = ("Need recognition", "Information search", "Evaluation of alternatives",
+              "Purchase decision", "Postpurchase behavior")
+    adopting = ("Awareness", "Interest", "Evaluation", "Trial", "Adoption")
+    elements = [
+        text(118,80,"一般購買決策",size=15,weight=750,anchor="middle"),
+        text(322,80,"新產品採用",size=15,weight=750,anchor="middle"),
+    ]
+    for x, labels, fill in ((22,buying,MINT),(226,adopting,LILAC)):
+        for index, label in enumerate(labels):
+            y=93+index*41
+            elements += [rect(x,y,192,33,fill,9),
+                         text(x+96,y+22,label,size=13,weight=650,anchor="middle")]
+            if index < 4:
+                elements.append(down(x+96,y+34,6))
+    return svg("two-buyer-paths","兩個五步流程點分？",
+               "購買決策："+ "、".join(buying)+"。新產品採用："+ "、".join(adopting)+"。",
+               305,"".join(elements))
+
+
+def break_even():
+    # Worked example from the pricing mock: fixed costs 48,000, price
+    # 60, variable cost 20. Both lines are drawn with the same scale.
+    fixed, price, variable = 48000, 60, 20
+    units=fixed//(price-variable)
+    crossing=price*units
+    assert units==1200 and crossing==fixed+variable*units
+    def point(q, amount):
+        return (62+q/1800*336, 243-amount/1000*1.35)
+    origin=point(0,0)
+    fixed_start=point(0,fixed)
+    meet=point(units,crossing)
+    revenue_end=point(1800,price*1800)
+    cost_end=point(1800,fixed+variable*1800)
+    elements=[
+        text(27,79,"HK$’000",size=13,weight=750,fill=MUTED),
+        line(62,86,62,243), line(62,243,413,243),
+        text(52,247,"0",size=12,anchor="end",fill=MUTED),
+        text(52,fixed_start[1]+4,"48",size=12,anchor="end",fill=MUTED),
+        text(52,meet[1]+4,"72",size=12,anchor="end",fill=MUTED),
+        f'<path d="M62 {meet[1]}H{meet[0]}V243" stroke="#a2b2bf" stroke-width="1.3" fill="none" stroke-dasharray="4 4"/>',
+        f'<path d="M{origin[0]} {origin[1]}L{revenue_end[0]} {revenue_end[1]}" stroke="#15786a" stroke-width="3.4" fill="none"/>',
+        f'<path d="M{fixed_start[0]} {fixed_start[1]}L{cost_end[0]} {cost_end[1]}" stroke="#ad5b31" stroke-width="3.4" fill="none"/>',
+        f'<circle cx="{meet[0]}" cy="{meet[1]}" r="5" fill="#5a498b" stroke="#fff" stroke-width="1.7"/>',
+        line(meet[0],243,meet[0],249),
+        text(meet[0],268,"1,200",size=13,weight=750,anchor="middle"),
+        text(413,268,"銷量",size=13,anchor="end",fill=MUTED),
+        text(385,90,"Total revenue",size=13,weight=750,anchor="end",fill="#126f62"),
+        text(384,156,"Total cost",size=13,weight=750,anchor="end",fill="#944c2c"),
+        text(78,195,"Fixed costs：48,000",size=13,anchor="start",fill=MUTED),
+        rect(22,281,396,42,MINT),
+        text(220,307,"48,000 ÷ (60 − 20) = 1,200 件",size=16,weight=750,anchor="middle"),
+    ]
+    return svg("breakeven-plot","收支平衡：兩條線嘅交點",
+               "總收入每件增六十元，總成本由四萬八千元起，每件增二十元。兩線在一千二百件、七萬二千元相交。",
+               337,"".join(elements))
+
+
+def extra_drawings():
+    return {
+        2: (("ansoff-matrix","Ansoff 增長矩陣",
+             matrix("ansoff-visual","Ansoff：產品同市場新定舊？",
+                    ("現有產品","新產品"), (("現有","市場"),("新","市場")),
+                    (("Market penetration","舊客群買多啲原味咖啡","coin"),
+                     ("Product development","賣新品燕麥咖啡俾舊客群","spark"),
+                     ("Market development","帶原味咖啡去新地區","lens"),
+                     ("Diversification","向新客群賣新款寵物用品","box")),
+                    "現有市場：舊產品是 market penetration，新產品是 product development。新市場：舊產品是 market development，新產品是 diversification。"),
+              "新店開喺新地區但賣同款產品，係 market development。"),),
+        4: (("buyer-journeys","購買決策 vs 新產品採用",buyer_journeys(),
+              "用開端同結尾分：由 Need 去 Postpurchase 係一般購買決策；由 Awareness 去 Adoption 係新產品採用。"),),
+        5: (("buying-center","Buying Center 五個角色",
+             stack("purchase-roles","貓咖啡店換咖啡機：邊個做乜？",(
+                 ("User · 實際使用","咖啡師每日用部機。","heart"),
+                 ("Influencer · 影響規格或選擇","技師提出水壓、維修同安全要求。","spark"),
+                 ("Buyer · 助選供應商同談條款","採購同供應商議價，再落單。","coin"),
+                 ("Decider · 批准或揀最終方案","經理拍板用邊間供應商。","star"),
+                 ("Gatekeeper · 控制資訊流","行政初篩報價，決定邊份交俾經理。","box")),
+                   connected=False),
+              "一個人可以兼任幾個角色。跟題目問緊嘅行為判：談條款係 Buyer，拍板係 Decider。"),),
+        7: (("segment-bases","四個 Consumer Segmentation Bases",
+             stack("segment-choices","同一間貓咖啡店，可以點樣分客？",(
+                 ("Geographic · 喺邊度","附近校園、商業區、其他地區。","lens"),
+                 ("Demographic · 係邊個","按年齡、收入、職業，例如學生。","tag"),
+                 ("Psychographic · 點樣生活","重視安靜、鍾意獨自溫習嘅客人。","heart"),
+                 ("Behavioral · 點樣使用","按到訪頻率、消費場合或追求嘅利益。","clock")),
+                   connected=False),
+              "重視健康嘅生活方式偏 Psychographic；為低糖好處而買偏 Behavioral（benefits sought）。"),),
+        8: (("brand-development","Brand Development 四格",
+             matrix("brand-grid","品牌策略：品牌名 × 產品類別",
+                    ("現有產品類別","新產品類別"), (("現有","品牌名"),("新","品牌名")),
+                    (("Line extension","原品牌咖啡加新口味","spark"),
+                     ("Brand extension","原品牌開始賣雪糕","heart"),
+                     ("Multibrands","同公司另開咖啡品牌","tag"),
+                     ("New brands","新品牌賣新類寵物食品","box")),
+                    "現有名稱：舊類別 line extension，新類別 brand extension。新名稱：舊類別 multibrands，新類別 new brands。"),
+              "同一個品牌名加新口味係 Line extension；同名走入新產品類別先係 Brand extension。"),),
+        9: (("aida","AIDA 廣告文案流程",
+             stack("ad-aida","將貓咖啡廣告由睇到變做到",(
+                 ("Attention · 先停低睇","貓圖配大字，引人望實。","spark"),
+                 ("Interest · 想知多啲","介紹安靜自修區同插座。","lens"),
+                 ("Desire · 開始想要","展示自己舒舒服服讀書嘅情景。","heart"),
+                 ("Action · 做指定行動","加上即時預約按鈕。","tag"))),
+              "唔好將 Interest 同 Desire 寫成同一句：前者想了解，後者想體驗或擁有。"),),
+        10: (("break-even","Break-even 交點",break_even(),
+              "貢獻毛益每件 = 售價 − 單位變動成本。未到交點係虧損；交點以上喺本例先有營業利潤。"),),
+        11: (("vms-types","Vertical Marketing System 三種",
+              stack("vertical-systems","渠道成員靠乜協調？",(
+                  ("Corporate VMS · 同一業權","同一企業擁有多個渠道階段。","box"),
+                  ("Contractual VMS · 靠合約","獨立企業透過合約合作，例如特許經營。","chat"),
+                  ("Administered VMS · 靠規模或影響力","強勢零售商令供應商協調推廣同補貨。","star")),
+                    connected=False),
+              "分辨關鍵係 ownership、contract 定 power，唔係睇渠道有幾多層。"),),
+    }
+
+
 def pack(key, title, image, takeaway):
     return (f'<figure class="memory-figure" id="visual-{key}">'
             f'<figcaption><strong>{escape(title)}</strong></figcaption>{image}'
             f'<p class="memory-takeaway">{escape(takeaway)}</p></figure>')
 
 
-def visual_notes(week):
-    drawings = {
+def base_drawings():
+    return {
         1: (("need-want-demand","Need／Want／Demand",
              stack("needs-flow","由肚餓到買到飯",(
                  ("Need · 有基本需要","我肚餓，想食啲嘢。","heart"),
@@ -268,4 +384,18 @@ def visual_notes(week):
         13: (("research","Primary／Secondary Data 同 Research Methods",research(),
              "資料類別睇原本收集目的；方法睇你想了解分佈、深入原因，定檢驗因果。"),),
     }
-    return "".join(pack(*item) for item in drawings.get(week, ()))
+
+
+DRAWINGS = base_drawings()
+for chapter, extra in extra_drawings().items():
+    DRAWINGS[chapter] += extra
+
+
+def visual_topics():
+    return ((week, slug, label)
+            for week, drawings in sorted(DRAWINGS.items())
+            for slug, label, _, _ in drawings)
+
+
+def visual_notes(week):
+    return "".join(pack(*item) for item in DRAWINGS.get(week, ()))
