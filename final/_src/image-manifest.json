@@ -1,0 +1,4240 @@
+[
+  {
+    "prefix": "w01",
+    "source": "Week 1 Slides.pdf",
+    "pages": 54,
+    "items": [
+      {
+        "file": "w01-p001.jpg",
+        "bytes": 182353,
+        "page": 1
+      },
+      {
+        "file": "w01-p002.jpg",
+        "bytes": 128862,
+        "page": 2
+      },
+      {
+        "file": "w01-p003.jpg",
+        "bytes": 107555,
+        "page": 3
+      },
+      {
+        "file": "w01-p004.jpg",
+        "bytes": 88622,
+        "page": 4
+      },
+      {
+        "file": "w01-p005.jpg",
+        "bytes": 100814,
+        "page": 5
+      },
+      {
+        "file": "w01-p006.jpg",
+        "bytes": 123191,
+        "page": 6
+      },
+      {
+        "file": "w01-p007.jpg",
+        "bytes": 97481,
+        "page": 7
+      },
+      {
+        "file": "w01-p008.jpg",
+        "bytes": 97202,
+        "page": 8
+      },
+      {
+        "file": "w01-p009.jpg",
+        "bytes": 107804,
+        "page": 9
+      },
+      {
+        "file": "w01-p010.jpg",
+        "bytes": 94355,
+        "page": 10
+      },
+      {
+        "file": "w01-p011.jpg",
+        "bytes": 121534,
+        "page": 11
+      },
+      {
+        "file": "w01-p012.jpg",
+        "bytes": 112698,
+        "page": 12
+      },
+      {
+        "file": "w01-p013.jpg",
+        "bytes": 55850,
+        "page": 13
+      },
+      {
+        "file": "w01-p014.jpg",
+        "bytes": 85894,
+        "page": 14
+      },
+      {
+        "file": "w01-p015.jpg",
+        "bytes": 95443,
+        "page": 15
+      },
+      {
+        "file": "w01-p016.jpg",
+        "bytes": 108070,
+        "page": 16
+      },
+      {
+        "file": "w01-p017.jpg",
+        "bytes": 79688,
+        "page": 17
+      },
+      {
+        "file": "w01-p018.jpg",
+        "bytes": 99326,
+        "page": 18
+      },
+      {
+        "file": "w01-p019.jpg",
+        "bytes": 99326,
+        "page": 19
+      },
+      {
+        "file": "w01-p020.jpg",
+        "bytes": 106446,
+        "page": 20
+      },
+      {
+        "file": "w01-p021.jpg",
+        "bytes": 97984,
+        "page": 21
+      },
+      {
+        "file": "w01-p022.jpg",
+        "bytes": 100965,
+        "page": 22
+      },
+      {
+        "file": "w01-p023.jpg",
+        "bytes": 99391,
+        "page": 23
+      },
+      {
+        "file": "w01-p024.jpg",
+        "bytes": 93787,
+        "page": 24
+      },
+      {
+        "file": "w01-p025.jpg",
+        "bytes": 95352,
+        "page": 25
+      },
+      {
+        "file": "w01-p026.jpg",
+        "bytes": 98492,
+        "page": 26
+      },
+      {
+        "file": "w01-p027.jpg",
+        "bytes": 91552,
+        "page": 27
+      },
+      {
+        "file": "w01-p028.jpg",
+        "bytes": 131215,
+        "page": 28
+      },
+      {
+        "file": "w01-p029.jpg",
+        "bytes": 146322,
+        "page": 29
+      },
+      {
+        "file": "w01-p030.jpg",
+        "bytes": 126894,
+        "page": 30
+      },
+      {
+        "file": "w01-p031.jpg",
+        "bytes": 97051,
+        "page": 31
+      },
+      {
+        "file": "w01-p032.jpg",
+        "bytes": 112158,
+        "page": 32
+      },
+      {
+        "file": "w01-p033.jpg",
+        "bytes": 150024,
+        "page": 33
+      },
+      {
+        "file": "w01-p034.jpg",
+        "bytes": 109926,
+        "page": 34
+      },
+      {
+        "file": "w01-p035.jpg",
+        "bytes": 88077,
+        "page": 35
+      },
+      {
+        "file": "w01-p036.jpg",
+        "bytes": 95486,
+        "page": 36
+      },
+      {
+        "file": "w01-p037.jpg",
+        "bytes": 130610,
+        "page": 37
+      },
+      {
+        "file": "w01-p038.jpg",
+        "bytes": 99467,
+        "page": 38
+      },
+      {
+        "file": "w01-p039.jpg",
+        "bytes": 98938,
+        "page": 39
+      },
+      {
+        "file": "w01-p040.jpg",
+        "bytes": 117884,
+        "page": 40
+      },
+      {
+        "file": "w01-p041.jpg",
+        "bytes": 101026,
+        "page": 41
+      },
+      {
+        "file": "w01-p042.jpg",
+        "bytes": 100438,
+        "page": 42
+      },
+      {
+        "file": "w01-p043.jpg",
+        "bytes": 99293,
+        "page": 43
+      },
+      {
+        "file": "w01-p044.jpg",
+        "bytes": 73101,
+        "page": 44
+      },
+      {
+        "file": "w01-p045.jpg",
+        "bytes": 69838,
+        "page": 45
+      },
+      {
+        "file": "w01-p046.jpg",
+        "bytes": 105768,
+        "page": 46
+      },
+      {
+        "file": "w01-p047.jpg",
+        "bytes": 69387,
+        "page": 47
+      },
+      {
+        "file": "w01-p048.jpg",
+        "bytes": 63495,
+        "page": 48
+      },
+      {
+        "file": "w01-p049.jpg",
+        "bytes": 90732,
+        "page": 49
+      },
+      {
+        "file": "w01-p050.jpg",
+        "bytes": 101475,
+        "page": 50
+      },
+      {
+        "file": "w01-p051.jpg",
+        "bytes": 85529,
+        "page": 51
+      },
+      {
+        "file": "w01-p052.jpg",
+        "bytes": 74752,
+        "page": 52
+      },
+      {
+        "file": "w01-p053.jpg",
+        "bytes": 93050,
+        "page": 53
+      },
+      {
+        "file": "w01-p054.jpg",
+        "bytes": 104160,
+        "page": 54
+      }
+    ]
+  },
+  {
+    "prefix": "w02",
+    "source": "2026 Fall_Week 2.pdf",
+    "pages": 45,
+    "items": [
+      {
+        "file": "w02-p001.jpg",
+        "bytes": 130052,
+        "page": 1
+      },
+      {
+        "file": "w02-p002.jpg",
+        "bytes": 120951,
+        "page": 2
+      },
+      {
+        "file": "w02-p003.jpg",
+        "bytes": 101381,
+        "page": 3
+      },
+      {
+        "file": "w02-p004.jpg",
+        "bytes": 131450,
+        "page": 4
+      },
+      {
+        "file": "w02-p005.jpg",
+        "bytes": 38513,
+        "page": 5
+      },
+      {
+        "file": "w02-p006.jpg",
+        "bytes": 83123,
+        "page": 6
+      },
+      {
+        "file": "w02-p007.jpg",
+        "bytes": 101221,
+        "page": 7
+      },
+      {
+        "file": "w02-p008.jpg",
+        "bytes": 94828,
+        "page": 8
+      },
+      {
+        "file": "w02-p009.jpg",
+        "bytes": 96079,
+        "page": 9
+      },
+      {
+        "file": "w02-p010.jpg",
+        "bytes": 147728,
+        "page": 10
+      },
+      {
+        "file": "w02-p011.jpg",
+        "bytes": 91500,
+        "page": 11
+      },
+      {
+        "file": "w02-p012.jpg",
+        "bytes": 44271,
+        "page": 12
+      },
+      {
+        "file": "w02-p013.jpg",
+        "bytes": 58114,
+        "page": 13
+      },
+      {
+        "file": "w02-p014.jpg",
+        "bytes": 101400,
+        "page": 14
+      },
+      {
+        "file": "w02-p015.jpg",
+        "bytes": 94484,
+        "page": 15
+      },
+      {
+        "file": "w02-p016.jpg",
+        "bytes": 92538,
+        "page": 16
+      },
+      {
+        "file": "w02-p017.jpg",
+        "bytes": 94473,
+        "page": 17
+      },
+      {
+        "file": "w02-p018.jpg",
+        "bytes": 142267,
+        "page": 18
+      },
+      {
+        "file": "w02-p019.jpg",
+        "bytes": 114007,
+        "page": 19
+      },
+      {
+        "file": "w02-p020.jpg",
+        "bytes": 84223,
+        "page": 20
+      },
+      {
+        "file": "w02-p021.jpg",
+        "bytes": 118386,
+        "page": 21
+      },
+      {
+        "file": "w02-p022.jpg",
+        "bytes": 102822,
+        "page": 22
+      },
+      {
+        "file": "w02-p023.jpg",
+        "bytes": 58715,
+        "page": 23
+      },
+      {
+        "file": "w02-p024.jpg",
+        "bytes": 135034,
+        "page": 24
+      },
+      {
+        "file": "w02-p025.jpg",
+        "bytes": 127431,
+        "page": 25
+      },
+      {
+        "file": "w02-p026.jpg",
+        "bytes": 141141,
+        "page": 26
+      },
+      {
+        "file": "w02-p027.jpg",
+        "bytes": 109624,
+        "page": 27
+      },
+      {
+        "file": "w02-p028.jpg",
+        "bytes": 52794,
+        "page": 28
+      },
+      {
+        "file": "w02-p029.jpg",
+        "bytes": 122109,
+        "page": 29
+      },
+      {
+        "file": "w02-p030.jpg",
+        "bytes": 100107,
+        "page": 30
+      },
+      {
+        "file": "w02-p031.jpg",
+        "bytes": 122456,
+        "page": 31
+      },
+      {
+        "file": "w02-p032.jpg",
+        "bytes": 127659,
+        "page": 32
+      },
+      {
+        "file": "w02-p033.jpg",
+        "bytes": 113586,
+        "page": 33
+      },
+      {
+        "file": "w02-p034.jpg",
+        "bytes": 101023,
+        "page": 34
+      },
+      {
+        "file": "w02-p035.jpg",
+        "bytes": 123507,
+        "page": 35
+      },
+      {
+        "file": "w02-p036.jpg",
+        "bytes": 107141,
+        "page": 36
+      },
+      {
+        "file": "w02-p037.jpg",
+        "bytes": 94290,
+        "page": 37
+      },
+      {
+        "file": "w02-p038.jpg",
+        "bytes": 94446,
+        "page": 38
+      },
+      {
+        "file": "w02-p039.jpg",
+        "bytes": 152902,
+        "page": 39
+      },
+      {
+        "file": "w02-p040.jpg",
+        "bytes": 105582,
+        "page": 40
+      },
+      {
+        "file": "w02-p041.jpg",
+        "bytes": 195274,
+        "page": 41
+      },
+      {
+        "file": "w02-p042.jpg",
+        "bytes": 99953,
+        "page": 42
+      },
+      {
+        "file": "w02-p043.jpg",
+        "bytes": 106355,
+        "page": 43
+      },
+      {
+        "file": "w02-p044.jpg",
+        "bytes": 98511,
+        "page": 44
+      },
+      {
+        "file": "w02-p045.jpg",
+        "bytes": 106735,
+        "page": 45
+      }
+    ]
+  },
+  {
+    "prefix": "w03",
+    "source": "2026 Fall_Week 3.pdf",
+    "pages": 53,
+    "items": [
+      {
+        "file": "w03-p001.jpg",
+        "bytes": 147732,
+        "page": 1
+      },
+      {
+        "file": "w03-p002.jpg",
+        "bytes": 95448,
+        "page": 2
+      },
+      {
+        "file": "w03-p003.jpg",
+        "bytes": 112717,
+        "page": 3
+      },
+      {
+        "file": "w03-p004.jpg",
+        "bytes": 107356,
+        "page": 4
+      },
+      {
+        "file": "w03-p005.jpg",
+        "bytes": 119059,
+        "page": 5
+      },
+      {
+        "file": "w03-p006.jpg",
+        "bytes": 109387,
+        "page": 6
+      },
+      {
+        "file": "w03-p007.jpg",
+        "bytes": 98864,
+        "page": 7
+      },
+      {
+        "file": "w03-p008.jpg",
+        "bytes": 120259,
+        "page": 8
+      },
+      {
+        "file": "w03-p009.jpg",
+        "bytes": 47794,
+        "page": 9
+      },
+      {
+        "file": "w03-p010.jpg",
+        "bytes": 107426,
+        "page": 10
+      },
+      {
+        "file": "w03-p011.jpg",
+        "bytes": 98804,
+        "page": 11
+      },
+      {
+        "file": "w03-p012.jpg",
+        "bytes": 107766,
+        "page": 12
+      },
+      {
+        "file": "w03-p013.jpg",
+        "bytes": 93621,
+        "page": 13
+      },
+      {
+        "file": "w03-p014.jpg",
+        "bytes": 93896,
+        "page": 14
+      },
+      {
+        "file": "w03-p015.jpg",
+        "bytes": 95285,
+        "page": 15
+      },
+      {
+        "file": "w03-p016.jpg",
+        "bytes": 95033,
+        "page": 16
+      },
+      {
+        "file": "w03-p017.jpg",
+        "bytes": 62875,
+        "page": 17
+      },
+      {
+        "file": "w03-p018.jpg",
+        "bytes": 112694,
+        "page": 18
+      },
+      {
+        "file": "w03-p019.jpg",
+        "bytes": 126041,
+        "page": 19
+      },
+      {
+        "file": "w03-p020.jpg",
+        "bytes": 97068,
+        "page": 20
+      },
+      {
+        "file": "w03-p021.jpg",
+        "bytes": 130746,
+        "page": 21
+      },
+      {
+        "file": "w03-p022.jpg",
+        "bytes": 50658,
+        "page": 22
+      },
+      {
+        "file": "w03-p023.jpg",
+        "bytes": 101509,
+        "page": 23
+      },
+      {
+        "file": "w03-p024.jpg",
+        "bytes": 141547,
+        "page": 24
+      },
+      {
+        "file": "w03-p025.jpg",
+        "bytes": 96198,
+        "page": 25
+      },
+      {
+        "file": "w03-p026.jpg",
+        "bytes": 96420,
+        "page": 26
+      },
+      {
+        "file": "w03-p027.jpg",
+        "bytes": 106103,
+        "page": 27
+      },
+      {
+        "file": "w03-p028.jpg",
+        "bytes": 96179,
+        "page": 28
+      },
+      {
+        "file": "w03-p029.jpg",
+        "bytes": 117380,
+        "page": 29
+      },
+      {
+        "file": "w03-p030.jpg",
+        "bytes": 93893,
+        "page": 30
+      },
+      {
+        "file": "w03-p031.jpg",
+        "bytes": 99279,
+        "page": 31
+      },
+      {
+        "file": "w03-p032.jpg",
+        "bytes": 97402,
+        "page": 32
+      },
+      {
+        "file": "w03-p033.jpg",
+        "bytes": 97220,
+        "page": 33
+      },
+      {
+        "file": "w03-p034.jpg",
+        "bytes": 94346,
+        "page": 34
+      },
+      {
+        "file": "w03-p035.jpg",
+        "bytes": 44067,
+        "page": 35
+      },
+      {
+        "file": "w03-p036.jpg",
+        "bytes": 78689,
+        "page": 36
+      },
+      {
+        "file": "w03-p037.jpg",
+        "bytes": 102142,
+        "page": 37
+      },
+      {
+        "file": "w03-p038.jpg",
+        "bytes": 92586,
+        "page": 38
+      },
+      {
+        "file": "w03-p039.jpg",
+        "bytes": 85767,
+        "page": 39
+      },
+      {
+        "file": "w03-p040.jpg",
+        "bytes": 92503,
+        "page": 40
+      },
+      {
+        "file": "w03-p041.jpg",
+        "bytes": 96541,
+        "page": 41
+      },
+      {
+        "file": "w03-p042.jpg",
+        "bytes": 40175,
+        "page": 42
+      },
+      {
+        "file": "w03-p043.jpg",
+        "bytes": 101014,
+        "page": 43
+      },
+      {
+        "file": "w03-p044.jpg",
+        "bytes": 100831,
+        "page": 44
+      },
+      {
+        "file": "w03-p045.jpg",
+        "bytes": 161264,
+        "page": 45
+      },
+      {
+        "file": "w03-p046.jpg",
+        "bytes": 96177,
+        "page": 46
+      },
+      {
+        "file": "w03-p047.jpg",
+        "bytes": 101046,
+        "page": 47
+      },
+      {
+        "file": "w03-p048.jpg",
+        "bytes": 106745,
+        "page": 48
+      },
+      {
+        "file": "w03-p049.jpg",
+        "bytes": 96810,
+        "page": 49
+      },
+      {
+        "file": "w03-p050.jpg",
+        "bytes": 109754,
+        "page": 50
+      },
+      {
+        "file": "w03-p051.jpg",
+        "bytes": 102293,
+        "page": 51
+      },
+      {
+        "file": "w03-p052.jpg",
+        "bytes": 40154,
+        "page": 52
+      },
+      {
+        "file": "w03-p053.jpg",
+        "bytes": 98893,
+        "page": 53
+      }
+    ]
+  },
+  {
+    "prefix": "w04",
+    "source": "2026 Fall_Week 4.pdf",
+    "pages": 68,
+    "items": [
+      {
+        "file": "w04-p001.jpg",
+        "bytes": 178306,
+        "page": 1
+      },
+      {
+        "file": "w04-p002.jpg",
+        "bytes": 95072,
+        "page": 2
+      },
+      {
+        "file": "w04-p003.jpg",
+        "bytes": 100320,
+        "page": 3
+      },
+      {
+        "file": "w04-p004.jpg",
+        "bytes": 55129,
+        "page": 4
+      },
+      {
+        "file": "w04-p005.jpg",
+        "bytes": 93403,
+        "page": 5
+      },
+      {
+        "file": "w04-p006.jpg",
+        "bytes": 107666,
+        "page": 6
+      },
+      {
+        "file": "w04-p007.jpg",
+        "bytes": 98970,
+        "page": 7
+      },
+      {
+        "file": "w04-p008.jpg",
+        "bytes": 93262,
+        "page": 8
+      },
+      {
+        "file": "w04-p009.jpg",
+        "bytes": 116694,
+        "page": 9
+      },
+      {
+        "file": "w04-p010.jpg",
+        "bytes": 123980,
+        "page": 10
+      },
+      {
+        "file": "w04-p011.jpg",
+        "bytes": 67981,
+        "page": 11
+      },
+      {
+        "file": "w04-p012.jpg",
+        "bytes": 60663,
+        "page": 12
+      },
+      {
+        "file": "w04-p013.jpg",
+        "bytes": 96935,
+        "page": 13
+      },
+      {
+        "file": "w04-p014.jpg",
+        "bytes": 46622,
+        "page": 14
+      },
+      {
+        "file": "w04-p015.jpg",
+        "bytes": 96945,
+        "page": 15
+      },
+      {
+        "file": "w04-p016.jpg",
+        "bytes": 41105,
+        "page": 16
+      },
+      {
+        "file": "w04-p017.jpg",
+        "bytes": 106438,
+        "page": 17
+      },
+      {
+        "file": "w04-p018.jpg",
+        "bytes": 98220,
+        "page": 18
+      },
+      {
+        "file": "w04-p019.jpg",
+        "bytes": 99439,
+        "page": 19
+      },
+      {
+        "file": "w04-p020.jpg",
+        "bytes": 68935,
+        "page": 20
+      },
+      {
+        "file": "w04-p021.jpg",
+        "bytes": 106465,
+        "page": 21
+      },
+      {
+        "file": "w04-p022.jpg",
+        "bytes": 93965,
+        "page": 22
+      },
+      {
+        "file": "w04-p023.jpg",
+        "bytes": 88192,
+        "page": 23
+      },
+      {
+        "file": "w04-p024.jpg",
+        "bytes": 97137,
+        "page": 24
+      },
+      {
+        "file": "w04-p025.jpg",
+        "bytes": 98220,
+        "page": 25
+      },
+      {
+        "file": "w04-p026.jpg",
+        "bytes": 95597,
+        "page": 26
+      },
+      {
+        "file": "w04-p027.jpg",
+        "bytes": 90873,
+        "page": 27
+      },
+      {
+        "file": "w04-p028.jpg",
+        "bytes": 83180,
+        "page": 28
+      },
+      {
+        "file": "w04-p029.jpg",
+        "bytes": 141352,
+        "page": 29
+      },
+      {
+        "file": "w04-p030.jpg",
+        "bytes": 105242,
+        "page": 30
+      },
+      {
+        "file": "w04-p031.jpg",
+        "bytes": 135318,
+        "page": 31
+      },
+      {
+        "file": "w04-p032.jpg",
+        "bytes": 103553,
+        "page": 32
+      },
+      {
+        "file": "w04-p033.jpg",
+        "bytes": 98220,
+        "page": 33
+      },
+      {
+        "file": "w04-p034.jpg",
+        "bytes": 95725,
+        "page": 34
+      },
+      {
+        "file": "w04-p035.jpg",
+        "bytes": 54925,
+        "page": 35
+      },
+      {
+        "file": "w04-p036.jpg",
+        "bytes": 61298,
+        "page": 36
+      },
+      {
+        "file": "w04-p037.jpg",
+        "bytes": 93856,
+        "page": 37
+      },
+      {
+        "file": "w04-p038.jpg",
+        "bytes": 137905,
+        "page": 38
+      },
+      {
+        "file": "w04-p039.jpg",
+        "bytes": 98765,
+        "page": 39
+      },
+      {
+        "file": "w04-p040.jpg",
+        "bytes": 102106,
+        "page": 40
+      },
+      {
+        "file": "w04-p041.jpg",
+        "bytes": 98220,
+        "page": 41
+      },
+      {
+        "file": "w04-p042.jpg",
+        "bytes": 101932,
+        "page": 42
+      },
+      {
+        "file": "w04-p043.jpg",
+        "bytes": 107824,
+        "page": 43
+      },
+      {
+        "file": "w04-p044.jpg",
+        "bytes": 127927,
+        "page": 44
+      },
+      {
+        "file": "w04-p045.jpg",
+        "bytes": 97346,
+        "page": 45
+      },
+      {
+        "file": "w04-p046.jpg",
+        "bytes": 104426,
+        "page": 46
+      },
+      {
+        "file": "w04-p047.jpg",
+        "bytes": 99739,
+        "page": 47
+      },
+      {
+        "file": "w04-p048.jpg",
+        "bytes": 128544,
+        "page": 48
+      },
+      {
+        "file": "w04-p049.jpg",
+        "bytes": 53045,
+        "page": 49
+      },
+      {
+        "file": "w04-p050.jpg",
+        "bytes": 86916,
+        "page": 50
+      },
+      {
+        "file": "w04-p051.jpg",
+        "bytes": 97051,
+        "page": 51
+      },
+      {
+        "file": "w04-p052.jpg",
+        "bytes": 132127,
+        "page": 52
+      },
+      {
+        "file": "w04-p053.jpg",
+        "bytes": 99969,
+        "page": 53
+      },
+      {
+        "file": "w04-p054.jpg",
+        "bytes": 115042,
+        "page": 54
+      },
+      {
+        "file": "w04-p055.jpg",
+        "bytes": 95879,
+        "page": 55
+      },
+      {
+        "file": "w04-p056.jpg",
+        "bytes": 91814,
+        "page": 56
+      },
+      {
+        "file": "w04-p057.jpg",
+        "bytes": 105896,
+        "page": 57
+      },
+      {
+        "file": "w04-p058.jpg",
+        "bytes": 97780,
+        "page": 58
+      },
+      {
+        "file": "w04-p059.jpg",
+        "bytes": 97545,
+        "page": 59
+      },
+      {
+        "file": "w04-p060.jpg",
+        "bytes": 101592,
+        "page": 60
+      },
+      {
+        "file": "w04-p061.jpg",
+        "bytes": 97207,
+        "page": 61
+      },
+      {
+        "file": "w04-p062.jpg",
+        "bytes": 58693,
+        "page": 62
+      },
+      {
+        "file": "w04-p063.jpg",
+        "bytes": 39342,
+        "page": 63
+      },
+      {
+        "file": "w04-p064.jpg",
+        "bytes": 89969,
+        "page": 64
+      },
+      {
+        "file": "w04-p065.jpg",
+        "bytes": 100365,
+        "page": 65
+      },
+      {
+        "file": "w04-p066.jpg",
+        "bytes": 123233,
+        "page": 66
+      },
+      {
+        "file": "w04-p067.jpg",
+        "bytes": 94158,
+        "page": 67
+      },
+      {
+        "file": "w04-p068.jpg",
+        "bytes": 108299,
+        "page": 68
+      }
+    ]
+  },
+  {
+    "prefix": "w05",
+    "source": "2026 Fall_Week 5.pdf",
+    "pages": 49,
+    "items": [
+      {
+        "file": "w05-p001.jpg",
+        "bytes": 152754,
+        "page": 1
+      },
+      {
+        "file": "w05-p002.jpg",
+        "bytes": 100857,
+        "page": 2
+      },
+      {
+        "file": "w05-p003.jpg",
+        "bytes": 99649,
+        "page": 3
+      },
+      {
+        "file": "w05-p004.jpg",
+        "bytes": 100360,
+        "page": 4
+      },
+      {
+        "file": "w05-p005.jpg",
+        "bytes": 97181,
+        "page": 5
+      },
+      {
+        "file": "w05-p006.jpg",
+        "bytes": 91075,
+        "page": 6
+      },
+      {
+        "file": "w05-p007.jpg",
+        "bytes": 104282,
+        "page": 7
+      },
+      {
+        "file": "w05-p008.jpg",
+        "bytes": 60777,
+        "page": 8
+      },
+      {
+        "file": "w05-p009.jpg",
+        "bytes": 102934,
+        "page": 9
+      },
+      {
+        "file": "w05-p010.jpg",
+        "bytes": 48451,
+        "page": 10
+      },
+      {
+        "file": "w05-p011.jpg",
+        "bytes": 94734,
+        "page": 11
+      },
+      {
+        "file": "w05-p012.jpg",
+        "bytes": 110025,
+        "page": 12
+      },
+      {
+        "file": "w05-p013.jpg",
+        "bytes": 93213,
+        "page": 13
+      },
+      {
+        "file": "w05-p014.jpg",
+        "bytes": 104804,
+        "page": 14
+      },
+      {
+        "file": "w05-p015.jpg",
+        "bytes": 111516,
+        "page": 15
+      },
+      {
+        "file": "w05-p016.jpg",
+        "bytes": 40127,
+        "page": 16
+      },
+      {
+        "file": "w05-p017.jpg",
+        "bytes": 105063,
+        "page": 17
+      },
+      {
+        "file": "w05-p018.jpg",
+        "bytes": 95377,
+        "page": 18
+      },
+      {
+        "file": "w05-p019.jpg",
+        "bytes": 120356,
+        "page": 19
+      },
+      {
+        "file": "w05-p020.jpg",
+        "bytes": 109073,
+        "page": 20
+      },
+      {
+        "file": "w05-p021.jpg",
+        "bytes": 95174,
+        "page": 21
+      },
+      {
+        "file": "w05-p022.jpg",
+        "bytes": 112553,
+        "page": 22
+      },
+      {
+        "file": "w05-p023.jpg",
+        "bytes": 98136,
+        "page": 23
+      },
+      {
+        "file": "w05-p024.jpg",
+        "bytes": 91861,
+        "page": 24
+      },
+      {
+        "file": "w05-p025.jpg",
+        "bytes": 98604,
+        "page": 25
+      },
+      {
+        "file": "w05-p026.jpg",
+        "bytes": 96221,
+        "page": 26
+      },
+      {
+        "file": "w05-p027.jpg",
+        "bytes": 101896,
+        "page": 27
+      },
+      {
+        "file": "w05-p028.jpg",
+        "bytes": 93669,
+        "page": 28
+      },
+      {
+        "file": "w05-p029.jpg",
+        "bytes": 40801,
+        "page": 29
+      },
+      {
+        "file": "w05-p030.jpg",
+        "bytes": 96275,
+        "page": 30
+      },
+      {
+        "file": "w05-p031.jpg",
+        "bytes": 94895,
+        "page": 31
+      },
+      {
+        "file": "w05-p032.jpg",
+        "bytes": 96083,
+        "page": 32
+      },
+      {
+        "file": "w05-p033.jpg",
+        "bytes": 93527,
+        "page": 33
+      },
+      {
+        "file": "w05-p034.jpg",
+        "bytes": 102362,
+        "page": 34
+      },
+      {
+        "file": "w05-p035.jpg",
+        "bytes": 95495,
+        "page": 35
+      },
+      {
+        "file": "w05-p036.jpg",
+        "bytes": 101098,
+        "page": 36
+      },
+      {
+        "file": "w05-p037.jpg",
+        "bytes": 99755,
+        "page": 37
+      },
+      {
+        "file": "w05-p038.jpg",
+        "bytes": 92705,
+        "page": 38
+      },
+      {
+        "file": "w05-p039.jpg",
+        "bytes": 41364,
+        "page": 39
+      },
+      {
+        "file": "w05-p040.jpg",
+        "bytes": 91656,
+        "page": 40
+      },
+      {
+        "file": "w05-p041.jpg",
+        "bytes": 99164,
+        "page": 41
+      },
+      {
+        "file": "w05-p042.jpg",
+        "bytes": 100792,
+        "page": 42
+      },
+      {
+        "file": "w05-p043.jpg",
+        "bytes": 154659,
+        "page": 43
+      },
+      {
+        "file": "w05-p044.jpg",
+        "bytes": 158067,
+        "page": 44
+      },
+      {
+        "file": "w05-p045.jpg",
+        "bytes": 61296,
+        "page": 45
+      },
+      {
+        "file": "w05-p046.jpg",
+        "bytes": 111453,
+        "page": 46
+      },
+      {
+        "file": "w05-p047.jpg",
+        "bytes": 123608,
+        "page": 47
+      },
+      {
+        "file": "w05-p048.jpg",
+        "bytes": 107650,
+        "page": 48
+      },
+      {
+        "file": "w05-p049.jpg",
+        "bytes": 101674,
+        "page": 49
+      }
+    ]
+  },
+  {
+    "prefix": "w07",
+    "source": "2026 Fall_Week 7.pdf",
+    "pages": 70,
+    "items": [
+      {
+        "file": "w07-p001.jpg",
+        "bytes": 184744,
+        "page": 1
+      },
+      {
+        "file": "w07-p002.jpg",
+        "bytes": 101988,
+        "page": 2
+      },
+      {
+        "file": "w07-p003.jpg",
+        "bytes": 98334,
+        "page": 3
+      },
+      {
+        "file": "w07-p004.jpg",
+        "bytes": 120731,
+        "page": 4
+      },
+      {
+        "file": "w07-p005.jpg",
+        "bytes": 125944,
+        "page": 5
+      },
+      {
+        "file": "w07-p006.jpg",
+        "bytes": 102762,
+        "page": 6
+      },
+      {
+        "file": "w07-p007.jpg",
+        "bytes": 109443,
+        "page": 7
+      },
+      {
+        "file": "w07-p008.jpg",
+        "bytes": 98798,
+        "page": 8
+      },
+      {
+        "file": "w07-p009.jpg",
+        "bytes": 63427,
+        "page": 9
+      },
+      {
+        "file": "w07-p010.jpg",
+        "bytes": 114697,
+        "page": 10
+      },
+      {
+        "file": "w07-p011.jpg",
+        "bytes": 45767,
+        "page": 11
+      },
+      {
+        "file": "w07-p012.jpg",
+        "bytes": 78458,
+        "page": 12
+      },
+      {
+        "file": "w07-p013.jpg",
+        "bytes": 66807,
+        "page": 13
+      },
+      {
+        "file": "w07-p014.jpg",
+        "bytes": 101349,
+        "page": 14
+      },
+      {
+        "file": "w07-p015.jpg",
+        "bytes": 153662,
+        "page": 15
+      },
+      {
+        "file": "w07-p016.jpg",
+        "bytes": 140611,
+        "page": 16
+      },
+      {
+        "file": "w07-p017.jpg",
+        "bytes": 101313,
+        "page": 17
+      },
+      {
+        "file": "w07-p018.jpg",
+        "bytes": 97382,
+        "page": 18
+      },
+      {
+        "file": "w07-p019.jpg",
+        "bytes": 98167,
+        "page": 19
+      },
+      {
+        "file": "w07-p020.jpg",
+        "bytes": 99824,
+        "page": 20
+      },
+      {
+        "file": "w07-p021.jpg",
+        "bytes": 94101,
+        "page": 21
+      },
+      {
+        "file": "w07-p022.jpg",
+        "bytes": 96639,
+        "page": 22
+      },
+      {
+        "file": "w07-p023.jpg",
+        "bytes": 78397,
+        "page": 23
+      },
+      {
+        "file": "w07-p024.jpg",
+        "bytes": 120186,
+        "page": 24
+      },
+      {
+        "file": "w07-p025.jpg",
+        "bytes": 96043,
+        "page": 25
+      },
+      {
+        "file": "w07-p026.jpg",
+        "bytes": 75385,
+        "page": 26
+      },
+      {
+        "file": "w07-p027.jpg",
+        "bytes": 100637,
+        "page": 27
+      },
+      {
+        "file": "w07-p028.jpg",
+        "bytes": 99824,
+        "page": 28
+      },
+      {
+        "file": "w07-p029.jpg",
+        "bytes": 110901,
+        "page": 29
+      },
+      {
+        "file": "w07-p030.jpg",
+        "bytes": 100740,
+        "page": 30
+      },
+      {
+        "file": "w07-p031.jpg",
+        "bytes": 170580,
+        "page": 31
+      },
+      {
+        "file": "w07-p032.jpg",
+        "bytes": 106773,
+        "page": 32
+      },
+      {
+        "file": "w07-p033.jpg",
+        "bytes": 107353,
+        "page": 33
+      },
+      {
+        "file": "w07-p034.jpg",
+        "bytes": 78576,
+        "page": 34
+      },
+      {
+        "file": "w07-p035.jpg",
+        "bytes": 94379,
+        "page": 35
+      },
+      {
+        "file": "w07-p036.jpg",
+        "bytes": 86513,
+        "page": 36
+      },
+      {
+        "file": "w07-p037.jpg",
+        "bytes": 97582,
+        "page": 37
+      },
+      {
+        "file": "w07-p038.jpg",
+        "bytes": 96278,
+        "page": 38
+      },
+      {
+        "file": "w07-p039.jpg",
+        "bytes": 101624,
+        "page": 39
+      },
+      {
+        "file": "w07-p040.jpg",
+        "bytes": 127641,
+        "page": 40
+      },
+      {
+        "file": "w07-p041.jpg",
+        "bytes": 112151,
+        "page": 41
+      },
+      {
+        "file": "w07-p042.jpg",
+        "bytes": 52435,
+        "page": 42
+      },
+      {
+        "file": "w07-p043.jpg",
+        "bytes": 101965,
+        "page": 43
+      },
+      {
+        "file": "w07-p044.jpg",
+        "bytes": 92345,
+        "page": 44
+      },
+      {
+        "file": "w07-p045.jpg",
+        "bytes": 91564,
+        "page": 45
+      },
+      {
+        "file": "w07-p046.jpg",
+        "bytes": 94313,
+        "page": 46
+      },
+      {
+        "file": "w07-p047.jpg",
+        "bytes": 123961,
+        "page": 47
+      },
+      {
+        "file": "w07-p048.jpg",
+        "bytes": 94718,
+        "page": 48
+      },
+      {
+        "file": "w07-p049.jpg",
+        "bytes": 101955,
+        "page": 49
+      },
+      {
+        "file": "w07-p050.jpg",
+        "bytes": 105524,
+        "page": 50
+      },
+      {
+        "file": "w07-p051.jpg",
+        "bytes": 87361,
+        "page": 51
+      },
+      {
+        "file": "w07-p052.jpg",
+        "bytes": 126761,
+        "page": 52
+      },
+      {
+        "file": "w07-p053.jpg",
+        "bytes": 94797,
+        "page": 53
+      },
+      {
+        "file": "w07-p054.jpg",
+        "bytes": 109240,
+        "page": 54
+      },
+      {
+        "file": "w07-p055.jpg",
+        "bytes": 106939,
+        "page": 55
+      },
+      {
+        "file": "w07-p056.jpg",
+        "bytes": 109631,
+        "page": 56
+      },
+      {
+        "file": "w07-p057.jpg",
+        "bytes": 52012,
+        "page": 57
+      },
+      {
+        "file": "w07-p058.jpg",
+        "bytes": 99971,
+        "page": 58
+      },
+      {
+        "file": "w07-p059.jpg",
+        "bytes": 100015,
+        "page": 59
+      },
+      {
+        "file": "w07-p060.jpg",
+        "bytes": 106365,
+        "page": 60
+      },
+      {
+        "file": "w07-p061.jpg",
+        "bytes": 116335,
+        "page": 61
+      },
+      {
+        "file": "w07-p062.jpg",
+        "bytes": 112688,
+        "page": 62
+      },
+      {
+        "file": "w07-p063.jpg",
+        "bytes": 98104,
+        "page": 63
+      },
+      {
+        "file": "w07-p064.jpg",
+        "bytes": 123850,
+        "page": 64
+      },
+      {
+        "file": "w07-p065.jpg",
+        "bytes": 117445,
+        "page": 65
+      },
+      {
+        "file": "w07-p066.jpg",
+        "bytes": 105840,
+        "page": 66
+      },
+      {
+        "file": "w07-p067.jpg",
+        "bytes": 114618,
+        "page": 67
+      },
+      {
+        "file": "w07-p068.jpg",
+        "bytes": 132886,
+        "page": 68
+      },
+      {
+        "file": "w07-p069.jpg",
+        "bytes": 95065,
+        "page": 69
+      },
+      {
+        "file": "w07-p070.jpg",
+        "bytes": 107758,
+        "page": 70
+      }
+    ]
+  },
+  {
+    "prefix": "w08",
+    "source": "2026 Fall_Week 8 .pdf",
+    "pages": 82,
+    "items": [
+      {
+        "file": "w08-p001.jpg",
+        "bytes": 159422,
+        "page": 1
+      },
+      {
+        "file": "w08-p002.jpg",
+        "bytes": 122616,
+        "page": 2
+      },
+      {
+        "file": "w08-p003.jpg",
+        "bytes": 114060,
+        "page": 3
+      },
+      {
+        "file": "w08-p004.jpg",
+        "bytes": 46827,
+        "page": 4
+      },
+      {
+        "file": "w08-p005.jpg",
+        "bytes": 102658,
+        "page": 5
+      },
+      {
+        "file": "w08-p006.jpg",
+        "bytes": 45329,
+        "page": 6
+      },
+      {
+        "file": "w08-p007.jpg",
+        "bytes": 137240,
+        "page": 7
+      },
+      {
+        "file": "w08-p008.jpg",
+        "bytes": 108621,
+        "page": 8
+      },
+      {
+        "file": "w08-p009.jpg",
+        "bytes": 102307,
+        "page": 9
+      },
+      {
+        "file": "w08-p010.jpg",
+        "bytes": 102006,
+        "page": 10
+      },
+      {
+        "file": "w08-p011.jpg",
+        "bytes": 44398,
+        "page": 11
+      },
+      {
+        "file": "w08-p012.jpg",
+        "bytes": 88193,
+        "page": 12
+      },
+      {
+        "file": "w08-p013.jpg",
+        "bytes": 132598,
+        "page": 13
+      },
+      {
+        "file": "w08-p014.jpg",
+        "bytes": 127416,
+        "page": 14
+      },
+      {
+        "file": "w08-p015.jpg",
+        "bytes": 143965,
+        "page": 15
+      },
+      {
+        "file": "w08-p016.jpg",
+        "bytes": 97910,
+        "page": 16
+      },
+      {
+        "file": "w08-p017.jpg",
+        "bytes": 152595,
+        "page": 17
+      },
+      {
+        "file": "w08-p018.jpg",
+        "bytes": 131496,
+        "page": 18
+      },
+      {
+        "file": "w08-p019.jpg",
+        "bytes": 44997,
+        "page": 19
+      },
+      {
+        "file": "w08-p020.jpg",
+        "bytes": 91438,
+        "page": 20
+      },
+      {
+        "file": "w08-p021.jpg",
+        "bytes": 104215,
+        "page": 21
+      },
+      {
+        "file": "w08-p022.jpg",
+        "bytes": 99325,
+        "page": 22
+      },
+      {
+        "file": "w08-p023.jpg",
+        "bytes": 94291,
+        "page": 23
+      },
+      {
+        "file": "w08-p024.jpg",
+        "bytes": 111461,
+        "page": 24
+      },
+      {
+        "file": "w08-p025.jpg",
+        "bytes": 96213,
+        "page": 25
+      },
+      {
+        "file": "w08-p026.jpg",
+        "bytes": 132682,
+        "page": 26
+      },
+      {
+        "file": "w08-p027.jpg",
+        "bytes": 113573,
+        "page": 27
+      },
+      {
+        "file": "w08-p028.jpg",
+        "bytes": 57911,
+        "page": 28
+      },
+      {
+        "file": "w08-p029.jpg",
+        "bytes": 96900,
+        "page": 29
+      },
+      {
+        "file": "w08-p030.jpg",
+        "bytes": 93843,
+        "page": 30
+      },
+      {
+        "file": "w08-p031.jpg",
+        "bytes": 105213,
+        "page": 31
+      },
+      {
+        "file": "w08-p032.jpg",
+        "bytes": 96847,
+        "page": 32
+      },
+      {
+        "file": "w08-p033.jpg",
+        "bytes": 122780,
+        "page": 33
+      },
+      {
+        "file": "w08-p034.jpg",
+        "bytes": 104647,
+        "page": 34
+      },
+      {
+        "file": "w08-p035.jpg",
+        "bytes": 101078,
+        "page": 35
+      },
+      {
+        "file": "w08-p036.jpg",
+        "bytes": 92627,
+        "page": 36
+      },
+      {
+        "file": "w08-p037.jpg",
+        "bytes": 94986,
+        "page": 37
+      },
+      {
+        "file": "w08-p038.jpg",
+        "bytes": 93788,
+        "page": 38
+      },
+      {
+        "file": "w08-p039.jpg",
+        "bytes": 98266,
+        "page": 39
+      },
+      {
+        "file": "w08-p040.jpg",
+        "bytes": 111092,
+        "page": 40
+      },
+      {
+        "file": "w08-p041.jpg",
+        "bytes": 100595,
+        "page": 41
+      },
+      {
+        "file": "w08-p042.jpg",
+        "bytes": 106821,
+        "page": 42
+      },
+      {
+        "file": "w08-p043.jpg",
+        "bytes": 136067,
+        "page": 43
+      },
+      {
+        "file": "w08-p044.jpg",
+        "bytes": 91301,
+        "page": 44
+      },
+      {
+        "file": "w08-p045.jpg",
+        "bytes": 106541,
+        "page": 45
+      },
+      {
+        "file": "w08-p046.jpg",
+        "bytes": 101080,
+        "page": 46
+      },
+      {
+        "file": "w08-p047.jpg",
+        "bytes": 136128,
+        "page": 47
+      },
+      {
+        "file": "w08-p048.jpg",
+        "bytes": 95308,
+        "page": 48
+      },
+      {
+        "file": "w08-p049.jpg",
+        "bytes": 62158,
+        "page": 49
+      },
+      {
+        "file": "w08-p050.jpg",
+        "bytes": 96039,
+        "page": 50
+      },
+      {
+        "file": "w08-p051.jpg",
+        "bytes": 92176,
+        "page": 51
+      },
+      {
+        "file": "w08-p052.jpg",
+        "bytes": 81184,
+        "page": 52
+      },
+      {
+        "file": "w08-p053.jpg",
+        "bytes": 81184,
+        "page": 53
+      },
+      {
+        "file": "w08-p054.jpg",
+        "bytes": 112038,
+        "page": 54
+      },
+      {
+        "file": "w08-p055.jpg",
+        "bytes": 76774,
+        "page": 55
+      },
+      {
+        "file": "w08-p056.jpg",
+        "bytes": 100282,
+        "page": 56
+      },
+      {
+        "file": "w08-p057.jpg",
+        "bytes": 97166,
+        "page": 57
+      },
+      {
+        "file": "w08-p058.jpg",
+        "bytes": 95385,
+        "page": 58
+      },
+      {
+        "file": "w08-p059.jpg",
+        "bytes": 135082,
+        "page": 59
+      },
+      {
+        "file": "w08-p060.jpg",
+        "bytes": 76475,
+        "page": 60
+      },
+      {
+        "file": "w08-p061.jpg",
+        "bytes": 101973,
+        "page": 61
+      },
+      {
+        "file": "w08-p062.jpg",
+        "bytes": 50372,
+        "page": 62
+      },
+      {
+        "file": "w08-p063.jpg",
+        "bytes": 105420,
+        "page": 63
+      },
+      {
+        "file": "w08-p064.jpg",
+        "bytes": 95835,
+        "page": 64
+      },
+      {
+        "file": "w08-p065.jpg",
+        "bytes": 96984,
+        "page": 65
+      },
+      {
+        "file": "w08-p066.jpg",
+        "bytes": 98969,
+        "page": 66
+      },
+      {
+        "file": "w08-p067.jpg",
+        "bytes": 135184,
+        "page": 67
+      },
+      {
+        "file": "w08-p068.jpg",
+        "bytes": 136420,
+        "page": 68
+      },
+      {
+        "file": "w08-p069.jpg",
+        "bytes": 107001,
+        "page": 69
+      },
+      {
+        "file": "w08-p070.jpg",
+        "bytes": 107001,
+        "page": 70
+      },
+      {
+        "file": "w08-p071.jpg",
+        "bytes": 96758,
+        "page": 71
+      },
+      {
+        "file": "w08-p072.jpg",
+        "bytes": 55099,
+        "page": 72
+      },
+      {
+        "file": "w08-p073.jpg",
+        "bytes": 98048,
+        "page": 73
+      },
+      {
+        "file": "w08-p074.jpg",
+        "bytes": 97744,
+        "page": 74
+      },
+      {
+        "file": "w08-p075.jpg",
+        "bytes": 109884,
+        "page": 75
+      },
+      {
+        "file": "w08-p076.jpg",
+        "bytes": 57538,
+        "page": 76
+      },
+      {
+        "file": "w08-p077.jpg",
+        "bytes": 78282,
+        "page": 77
+      },
+      {
+        "file": "w08-p078.jpg",
+        "bytes": 99386,
+        "page": 78
+      },
+      {
+        "file": "w08-p079.jpg",
+        "bytes": 102170,
+        "page": 79
+      },
+      {
+        "file": "w08-p080.jpg",
+        "bytes": 100199,
+        "page": 80
+      },
+      {
+        "file": "w08-p081.jpg",
+        "bytes": 93988,
+        "page": 81
+      },
+      {
+        "file": "w08-p082.jpg",
+        "bytes": 100051,
+        "page": 82
+      }
+    ]
+  },
+  {
+    "prefix": "w09",
+    "source": "2026 Fall_Week 9.pdf",
+    "pages": 65,
+    "items": [
+      {
+        "file": "w09-p001.jpg",
+        "bytes": 195533,
+        "page": 1
+      },
+      {
+        "file": "w09-p002.jpg",
+        "bytes": 92876,
+        "page": 2
+      },
+      {
+        "file": "w09-p003.jpg",
+        "bytes": 98613,
+        "page": 3
+      },
+      {
+        "file": "w09-p004.jpg",
+        "bytes": 41260,
+        "page": 4
+      },
+      {
+        "file": "w09-p005.jpg",
+        "bytes": 90125,
+        "page": 5
+      },
+      {
+        "file": "w09-p006.jpg",
+        "bytes": 74885,
+        "page": 6
+      },
+      {
+        "file": "w09-p007.jpg",
+        "bytes": 95881,
+        "page": 7
+      },
+      {
+        "file": "w09-p008.jpg",
+        "bytes": 117944,
+        "page": 8
+      },
+      {
+        "file": "w09-p009.jpg",
+        "bytes": 108729,
+        "page": 9
+      },
+      {
+        "file": "w09-p010.jpg",
+        "bytes": 115987,
+        "page": 10
+      },
+      {
+        "file": "w09-p011.jpg",
+        "bytes": 124672,
+        "page": 11
+      },
+      {
+        "file": "w09-p012.jpg",
+        "bytes": 67960,
+        "page": 12
+      },
+      {
+        "file": "w09-p013.jpg",
+        "bytes": 120198,
+        "page": 13
+      },
+      {
+        "file": "w09-p014.jpg",
+        "bytes": 96201,
+        "page": 14
+      },
+      {
+        "file": "w09-p015.jpg",
+        "bytes": 137536,
+        "page": 15
+      },
+      {
+        "file": "w09-p016.jpg",
+        "bytes": 133687,
+        "page": 16
+      },
+      {
+        "file": "w09-p017.jpg",
+        "bytes": 100935,
+        "page": 17
+      },
+      {
+        "file": "w09-p018.jpg",
+        "bytes": 105852,
+        "page": 18
+      },
+      {
+        "file": "w09-p019.jpg",
+        "bytes": 95124,
+        "page": 19
+      },
+      {
+        "file": "w09-p020.jpg",
+        "bytes": 112766,
+        "page": 20
+      },
+      {
+        "file": "w09-p021.jpg",
+        "bytes": 53372,
+        "page": 21
+      },
+      {
+        "file": "w09-p022.jpg",
+        "bytes": 139879,
+        "page": 22
+      },
+      {
+        "file": "w09-p023.jpg",
+        "bytes": 93905,
+        "page": 23
+      },
+      {
+        "file": "w09-p024.jpg",
+        "bytes": 104140,
+        "page": 24
+      },
+      {
+        "file": "w09-p025.jpg",
+        "bytes": 117063,
+        "page": 25
+      },
+      {
+        "file": "w09-p026.jpg",
+        "bytes": 92469,
+        "page": 26
+      },
+      {
+        "file": "w09-p027.jpg",
+        "bytes": 155853,
+        "page": 27
+      },
+      {
+        "file": "w09-p028.jpg",
+        "bytes": 96639,
+        "page": 28
+      },
+      {
+        "file": "w09-p029.jpg",
+        "bytes": 90385,
+        "page": 29
+      },
+      {
+        "file": "w09-p030.jpg",
+        "bytes": 123321,
+        "page": 30
+      },
+      {
+        "file": "w09-p031.jpg",
+        "bytes": 51395,
+        "page": 31
+      },
+      {
+        "file": "w09-p032.jpg",
+        "bytes": 92956,
+        "page": 32
+      },
+      {
+        "file": "w09-p033.jpg",
+        "bytes": 136566,
+        "page": 33
+      },
+      {
+        "file": "w09-p034.jpg",
+        "bytes": 84102,
+        "page": 34
+      },
+      {
+        "file": "w09-p035.jpg",
+        "bytes": 97421,
+        "page": 35
+      },
+      {
+        "file": "w09-p036.jpg",
+        "bytes": 124323,
+        "page": 36
+      },
+      {
+        "file": "w09-p037.jpg",
+        "bytes": 95288,
+        "page": 37
+      },
+      {
+        "file": "w09-p038.jpg",
+        "bytes": 95863,
+        "page": 38
+      },
+      {
+        "file": "w09-p039.jpg",
+        "bytes": 71827,
+        "page": 39
+      },
+      {
+        "file": "w09-p040.jpg",
+        "bytes": 94814,
+        "page": 40
+      },
+      {
+        "file": "w09-p041.jpg",
+        "bytes": 99723,
+        "page": 41
+      },
+      {
+        "file": "w09-p042.jpg",
+        "bytes": 95931,
+        "page": 42
+      },
+      {
+        "file": "w09-p043.jpg",
+        "bytes": 138360,
+        "page": 43
+      },
+      {
+        "file": "w09-p044.jpg",
+        "bytes": 104144,
+        "page": 44
+      },
+      {
+        "file": "w09-p045.jpg",
+        "bytes": 127984,
+        "page": 45
+      },
+      {
+        "file": "w09-p046.jpg",
+        "bytes": 93326,
+        "page": 46
+      },
+      {
+        "file": "w09-p047.jpg",
+        "bytes": 53806,
+        "page": 47
+      },
+      {
+        "file": "w09-p048.jpg",
+        "bytes": 115856,
+        "page": 48
+      },
+      {
+        "file": "w09-p049.jpg",
+        "bytes": 97049,
+        "page": 49
+      },
+      {
+        "file": "w09-p050.jpg",
+        "bytes": 117196,
+        "page": 50
+      },
+      {
+        "file": "w09-p051.jpg",
+        "bytes": 96343,
+        "page": 51
+      },
+      {
+        "file": "w09-p052.jpg",
+        "bytes": 98255,
+        "page": 52
+      },
+      {
+        "file": "w09-p053.jpg",
+        "bytes": 84590,
+        "page": 53
+      },
+      {
+        "file": "w09-p054.jpg",
+        "bytes": 102842,
+        "page": 54
+      },
+      {
+        "file": "w09-p055.jpg",
+        "bytes": 112466,
+        "page": 55
+      },
+      {
+        "file": "w09-p056.jpg",
+        "bytes": 93644,
+        "page": 56
+      },
+      {
+        "file": "w09-p057.jpg",
+        "bytes": 107024,
+        "page": 57
+      },
+      {
+        "file": "w09-p058.jpg",
+        "bytes": 106229,
+        "page": 58
+      },
+      {
+        "file": "w09-p059.jpg",
+        "bytes": 98075,
+        "page": 59
+      },
+      {
+        "file": "w09-p060.jpg",
+        "bytes": 99363,
+        "page": 60
+      },
+      {
+        "file": "w09-p061.jpg",
+        "bytes": 138176,
+        "page": 61
+      },
+      {
+        "file": "w09-p062.jpg",
+        "bytes": 101888,
+        "page": 62
+      },
+      {
+        "file": "w09-p063.jpg",
+        "bytes": 101160,
+        "page": 63
+      },
+      {
+        "file": "w09-p064.jpg",
+        "bytes": 87801,
+        "page": 64
+      },
+      {
+        "file": "w09-p065.jpg",
+        "bytes": 76498,
+        "page": 65
+      }
+    ]
+  },
+  {
+    "prefix": "w10",
+    "source": "2026 Fall_Week 10.pdf",
+    "pages": 56,
+    "items": [
+      {
+        "file": "w10-p001.jpg",
+        "bytes": 126792,
+        "page": 1
+      },
+      {
+        "file": "w10-p002.jpg",
+        "bytes": 99471,
+        "page": 2
+      },
+      {
+        "file": "w10-p003.jpg",
+        "bytes": 92302,
+        "page": 3
+      },
+      {
+        "file": "w10-p004.jpg",
+        "bytes": 93881,
+        "page": 4
+      },
+      {
+        "file": "w10-p005.jpg",
+        "bytes": 86911,
+        "page": 5
+      },
+      {
+        "file": "w10-p006.jpg",
+        "bytes": 95462,
+        "page": 6
+      },
+      {
+        "file": "w10-p007.jpg",
+        "bytes": 99219,
+        "page": 7
+      },
+      {
+        "file": "w10-p008.jpg",
+        "bytes": 92617,
+        "page": 8
+      },
+      {
+        "file": "w10-p009.jpg",
+        "bytes": 95531,
+        "page": 9
+      },
+      {
+        "file": "w10-p010.jpg",
+        "bytes": 93519,
+        "page": 10
+      },
+      {
+        "file": "w10-p011.jpg",
+        "bytes": 55081,
+        "page": 11
+      },
+      {
+        "file": "w10-p012.jpg",
+        "bytes": 72440,
+        "page": 12
+      },
+      {
+        "file": "w10-p013.jpg",
+        "bytes": 59628,
+        "page": 13
+      },
+      {
+        "file": "w10-p014.jpg",
+        "bytes": 64161,
+        "page": 14
+      },
+      {
+        "file": "w10-p015.jpg",
+        "bytes": 101615,
+        "page": 15
+      },
+      {
+        "file": "w10-p016.jpg",
+        "bytes": 78086,
+        "page": 16
+      },
+      {
+        "file": "w10-p017.jpg",
+        "bytes": 109753,
+        "page": 17
+      },
+      {
+        "file": "w10-p018.jpg",
+        "bytes": 59832,
+        "page": 18
+      },
+      {
+        "file": "w10-p019.jpg",
+        "bytes": 102173,
+        "page": 19
+      },
+      {
+        "file": "w10-p020.jpg",
+        "bytes": 100193,
+        "page": 20
+      },
+      {
+        "file": "w10-p021.jpg",
+        "bytes": 71856,
+        "page": 21
+      },
+      {
+        "file": "w10-p022.jpg",
+        "bytes": 113979,
+        "page": 22
+      },
+      {
+        "file": "w10-p023.jpg",
+        "bytes": 131017,
+        "page": 23
+      },
+      {
+        "file": "w10-p024.jpg",
+        "bytes": 130000,
+        "page": 24
+      },
+      {
+        "file": "w10-p025.jpg",
+        "bytes": 170204,
+        "page": 25
+      },
+      {
+        "file": "w10-p026.jpg",
+        "bytes": 118967,
+        "page": 26
+      },
+      {
+        "file": "w10-p027.jpg",
+        "bytes": 133136,
+        "page": 27
+      },
+      {
+        "file": "w10-p028.jpg",
+        "bytes": 65310,
+        "page": 28
+      },
+      {
+        "file": "w10-p029.jpg",
+        "bytes": 82763,
+        "page": 29
+      },
+      {
+        "file": "w10-p030.jpg",
+        "bytes": 60661,
+        "page": 30
+      },
+      {
+        "file": "w10-p031.jpg",
+        "bytes": 64504,
+        "page": 31
+      },
+      {
+        "file": "w10-p032.jpg",
+        "bytes": 62408,
+        "page": 32
+      },
+      {
+        "file": "w10-p033.jpg",
+        "bytes": 80694,
+        "page": 33
+      },
+      {
+        "file": "w10-p034.jpg",
+        "bytes": 100498,
+        "page": 34
+      },
+      {
+        "file": "w10-p035.jpg",
+        "bytes": 101050,
+        "page": 35
+      },
+      {
+        "file": "w10-p036.jpg",
+        "bytes": 93451,
+        "page": 36
+      },
+      {
+        "file": "w10-p037.jpg",
+        "bytes": 88929,
+        "page": 37
+      },
+      {
+        "file": "w10-p038.jpg",
+        "bytes": 119981,
+        "page": 38
+      },
+      {
+        "file": "w10-p039.jpg",
+        "bytes": 117288,
+        "page": 39
+      },
+      {
+        "file": "w10-p040.jpg",
+        "bytes": 99461,
+        "page": 40
+      },
+      {
+        "file": "w10-p041.jpg",
+        "bytes": 96742,
+        "page": 41
+      },
+      {
+        "file": "w10-p042.jpg",
+        "bytes": 51897,
+        "page": 42
+      },
+      {
+        "file": "w10-p043.jpg",
+        "bytes": 52576,
+        "page": 43
+      },
+      {
+        "file": "w10-p044.jpg",
+        "bytes": 106594,
+        "page": 44
+      },
+      {
+        "file": "w10-p045.jpg",
+        "bytes": 112673,
+        "page": 45
+      },
+      {
+        "file": "w10-p046.jpg",
+        "bytes": 97824,
+        "page": 46
+      },
+      {
+        "file": "w10-p047.jpg",
+        "bytes": 101566,
+        "page": 47
+      },
+      {
+        "file": "w10-p048.jpg",
+        "bytes": 100795,
+        "page": 48
+      },
+      {
+        "file": "w10-p049.jpg",
+        "bytes": 108872,
+        "page": 49
+      },
+      {
+        "file": "w10-p050.jpg",
+        "bytes": 96938,
+        "page": 50
+      },
+      {
+        "file": "w10-p051.jpg",
+        "bytes": 116701,
+        "page": 51
+      },
+      {
+        "file": "w10-p052.jpg",
+        "bytes": 101259,
+        "page": 52
+      },
+      {
+        "file": "w10-p053.jpg",
+        "bytes": 37201,
+        "page": 53
+      },
+      {
+        "file": "w10-p054.jpg",
+        "bytes": 95182,
+        "page": 54
+      },
+      {
+        "file": "w10-p055.jpg",
+        "bytes": 106328,
+        "page": 55
+      },
+      {
+        "file": "w10-p056.jpg",
+        "bytes": 105232,
+        "page": 56
+      }
+    ]
+  },
+  {
+    "prefix": "w11",
+    "source": "2026 Fall_Week 11.pdf",
+    "pages": 73,
+    "items": [
+      {
+        "file": "w11-p001.jpg",
+        "bytes": 176262,
+        "page": 1
+      },
+      {
+        "file": "w11-p002.jpg",
+        "bytes": 80766,
+        "page": 2
+      },
+      {
+        "file": "w11-p003.jpg",
+        "bytes": 129403,
+        "page": 3
+      },
+      {
+        "file": "w11-p004.jpg",
+        "bytes": 100249,
+        "page": 4
+      },
+      {
+        "file": "w11-p005.jpg",
+        "bytes": 111933,
+        "page": 5
+      },
+      {
+        "file": "w11-p006.jpg",
+        "bytes": 52447,
+        "page": 6
+      },
+      {
+        "file": "w11-p007.jpg",
+        "bytes": 95339,
+        "page": 7
+      },
+      {
+        "file": "w11-p008.jpg",
+        "bytes": 50283,
+        "page": 8
+      },
+      {
+        "file": "w11-p009.jpg",
+        "bytes": 78577,
+        "page": 9
+      },
+      {
+        "file": "w11-p010.jpg",
+        "bytes": 95881,
+        "page": 10
+      },
+      {
+        "file": "w11-p011.jpg",
+        "bytes": 89332,
+        "page": 11
+      },
+      {
+        "file": "w11-p012.jpg",
+        "bytes": 99051,
+        "page": 12
+      },
+      {
+        "file": "w11-p013.jpg",
+        "bytes": 96980,
+        "page": 13
+      },
+      {
+        "file": "w11-p014.jpg",
+        "bytes": 99210,
+        "page": 14
+      },
+      {
+        "file": "w11-p015.jpg",
+        "bytes": 99999,
+        "page": 15
+      },
+      {
+        "file": "w11-p016.jpg",
+        "bytes": 95106,
+        "page": 16
+      },
+      {
+        "file": "w11-p017.jpg",
+        "bytes": 123569,
+        "page": 17
+      },
+      {
+        "file": "w11-p018.jpg",
+        "bytes": 93336,
+        "page": 18
+      },
+      {
+        "file": "w11-p019.jpg",
+        "bytes": 112945,
+        "page": 19
+      },
+      {
+        "file": "w11-p020.jpg",
+        "bytes": 133878,
+        "page": 20
+      },
+      {
+        "file": "w11-p021.jpg",
+        "bytes": 146389,
+        "page": 21
+      },
+      {
+        "file": "w11-p022.jpg",
+        "bytes": 145211,
+        "page": 22
+      },
+      {
+        "file": "w11-p023.jpg",
+        "bytes": 120409,
+        "page": 23
+      },
+      {
+        "file": "w11-p024.jpg",
+        "bytes": 92678,
+        "page": 24
+      },
+      {
+        "file": "w11-p025.jpg",
+        "bytes": 99778,
+        "page": 25
+      },
+      {
+        "file": "w11-p026.jpg",
+        "bytes": 95624,
+        "page": 26
+      },
+      {
+        "file": "w11-p027.jpg",
+        "bytes": 50306,
+        "page": 27
+      },
+      {
+        "file": "w11-p028.jpg",
+        "bytes": 114729,
+        "page": 28
+      },
+      {
+        "file": "w11-p029.jpg",
+        "bytes": 99207,
+        "page": 29
+      },
+      {
+        "file": "w11-p030.jpg",
+        "bytes": 102163,
+        "page": 30
+      },
+      {
+        "file": "w11-p031.jpg",
+        "bytes": 102087,
+        "page": 31
+      },
+      {
+        "file": "w11-p032.jpg",
+        "bytes": 86699,
+        "page": 32
+      },
+      {
+        "file": "w11-p033.jpg",
+        "bytes": 95316,
+        "page": 33
+      },
+      {
+        "file": "w11-p034.jpg",
+        "bytes": 98572,
+        "page": 34
+      },
+      {
+        "file": "w11-p035.jpg",
+        "bytes": 97594,
+        "page": 35
+      },
+      {
+        "file": "w11-p036.jpg",
+        "bytes": 95441,
+        "page": 36
+      },
+      {
+        "file": "w11-p037.jpg",
+        "bytes": 99855,
+        "page": 37
+      },
+      {
+        "file": "w11-p038.jpg",
+        "bytes": 98709,
+        "page": 38
+      },
+      {
+        "file": "w11-p039.jpg",
+        "bytes": 105846,
+        "page": 39
+      },
+      {
+        "file": "w11-p040.jpg",
+        "bytes": 96700,
+        "page": 40
+      },
+      {
+        "file": "w11-p041.jpg",
+        "bytes": 101188,
+        "page": 41
+      },
+      {
+        "file": "w11-p042.jpg",
+        "bytes": 93682,
+        "page": 42
+      },
+      {
+        "file": "w11-p043.jpg",
+        "bytes": 100578,
+        "page": 43
+      },
+      {
+        "file": "w11-p044.jpg",
+        "bytes": 95242,
+        "page": 44
+      },
+      {
+        "file": "w11-p045.jpg",
+        "bytes": 38131,
+        "page": 45
+      },
+      {
+        "file": "w11-p046.jpg",
+        "bytes": 75978,
+        "page": 46
+      },
+      {
+        "file": "w11-p047.jpg",
+        "bytes": 93449,
+        "page": 47
+      },
+      {
+        "file": "w11-p048.jpg",
+        "bytes": 94856,
+        "page": 48
+      },
+      {
+        "file": "w11-p049.jpg",
+        "bytes": 72889,
+        "page": 49
+      },
+      {
+        "file": "w11-p050.jpg",
+        "bytes": 100908,
+        "page": 50
+      },
+      {
+        "file": "w11-p051.jpg",
+        "bytes": 85391,
+        "page": 51
+      },
+      {
+        "file": "w11-p052.jpg",
+        "bytes": 105892,
+        "page": 52
+      },
+      {
+        "file": "w11-p053.jpg",
+        "bytes": 76848,
+        "page": 53
+      },
+      {
+        "file": "w11-p054.jpg",
+        "bytes": 89371,
+        "page": 54
+      },
+      {
+        "file": "w11-p055.jpg",
+        "bytes": 101775,
+        "page": 55
+      },
+      {
+        "file": "w11-p056.jpg",
+        "bytes": 42781,
+        "page": 56
+      },
+      {
+        "file": "w11-p057.jpg",
+        "bytes": 89788,
+        "page": 57
+      },
+      {
+        "file": "w11-p058.jpg",
+        "bytes": 100709,
+        "page": 58
+      },
+      {
+        "file": "w11-p059.jpg",
+        "bytes": 101796,
+        "page": 59
+      },
+      {
+        "file": "w11-p060.jpg",
+        "bytes": 90142,
+        "page": 60
+      },
+      {
+        "file": "w11-p061.jpg",
+        "bytes": 102010,
+        "page": 61
+      },
+      {
+        "file": "w11-p062.jpg",
+        "bytes": 92530,
+        "page": 62
+      },
+      {
+        "file": "w11-p063.jpg",
+        "bytes": 51878,
+        "page": 63
+      },
+      {
+        "file": "w11-p064.jpg",
+        "bytes": 90824,
+        "page": 64
+      },
+      {
+        "file": "w11-p065.jpg",
+        "bytes": 94911,
+        "page": 65
+      },
+      {
+        "file": "w11-p066.jpg",
+        "bytes": 115410,
+        "page": 66
+      },
+      {
+        "file": "w11-p067.jpg",
+        "bytes": 108101,
+        "page": 67
+      },
+      {
+        "file": "w11-p068.jpg",
+        "bytes": 104117,
+        "page": 68
+      },
+      {
+        "file": "w11-p069.jpg",
+        "bytes": 137506,
+        "page": 69
+      },
+      {
+        "file": "w11-p070.jpg",
+        "bytes": 102347,
+        "page": 70
+      },
+      {
+        "file": "w11-p071.jpg",
+        "bytes": 96422,
+        "page": 71
+      },
+      {
+        "file": "w11-p072.jpg",
+        "bytes": 93229,
+        "page": 72
+      },
+      {
+        "file": "w11-p073.jpg",
+        "bytes": 95989,
+        "page": 73
+      }
+    ]
+  },
+  {
+    "prefix": "w13",
+    "source": "2026 Fall_Week 13.pdf",
+    "pages": 132,
+    "items": [
+      {
+        "file": "w13-p001.jpg",
+        "bytes": 181299,
+        "page": 1
+      },
+      {
+        "file": "w13-p002.jpg",
+        "bytes": 108903,
+        "page": 2
+      },
+      {
+        "file": "w13-p003.jpg",
+        "bytes": 96596,
+        "page": 3
+      },
+      {
+        "file": "w13-p004.jpg",
+        "bytes": 133674,
+        "page": 4
+      },
+      {
+        "file": "w13-p005.jpg",
+        "bytes": 52174,
+        "page": 5
+      },
+      {
+        "file": "w13-p006.jpg",
+        "bytes": 101821,
+        "page": 6
+      },
+      {
+        "file": "w13-p007.jpg",
+        "bytes": 100365,
+        "page": 7
+      },
+      {
+        "file": "w13-p008.jpg",
+        "bytes": 97503,
+        "page": 8
+      },
+      {
+        "file": "w13-p009.jpg",
+        "bytes": 102250,
+        "page": 9
+      },
+      {
+        "file": "w13-p010.jpg",
+        "bytes": 95789,
+        "page": 10
+      },
+      {
+        "file": "w13-p011.jpg",
+        "bytes": 72169,
+        "page": 11
+      },
+      {
+        "file": "w13-p012.jpg",
+        "bytes": 91212,
+        "page": 12
+      },
+      {
+        "file": "w13-p013.jpg",
+        "bytes": 94133,
+        "page": 13
+      },
+      {
+        "file": "w13-p014.jpg",
+        "bytes": 106434,
+        "page": 14
+      },
+      {
+        "file": "w13-p015.jpg",
+        "bytes": 97887,
+        "page": 15
+      },
+      {
+        "file": "w13-p016.jpg",
+        "bytes": 100641,
+        "page": 16
+      },
+      {
+        "file": "w13-p017.jpg",
+        "bytes": 97243,
+        "page": 17
+      },
+      {
+        "file": "w13-p018.jpg",
+        "bytes": 93101,
+        "page": 18
+      },
+      {
+        "file": "w13-p019.jpg",
+        "bytes": 113924,
+        "page": 19
+      },
+      {
+        "file": "w13-p020.jpg",
+        "bytes": 93006,
+        "page": 20
+      },
+      {
+        "file": "w13-p021.jpg",
+        "bytes": 75070,
+        "page": 21
+      },
+      {
+        "file": "w13-p022.jpg",
+        "bytes": 163447,
+        "page": 22
+      },
+      {
+        "file": "w13-p023.jpg",
+        "bytes": 38458,
+        "page": 23
+      },
+      {
+        "file": "w13-p024.jpg",
+        "bytes": 65396,
+        "page": 24
+      },
+      {
+        "file": "w13-p025.jpg",
+        "bytes": 90488,
+        "page": 25
+      },
+      {
+        "file": "w13-p026.jpg",
+        "bytes": 89904,
+        "page": 26
+      },
+      {
+        "file": "w13-p027.jpg",
+        "bytes": 93262,
+        "page": 27
+      },
+      {
+        "file": "w13-p028.jpg",
+        "bytes": 96979,
+        "page": 28
+      },
+      {
+        "file": "w13-p029.jpg",
+        "bytes": 38120,
+        "page": 29
+      },
+      {
+        "file": "w13-p030.jpg",
+        "bytes": 130737,
+        "page": 30
+      },
+      {
+        "file": "w13-p031.jpg",
+        "bytes": 111775,
+        "page": 31
+      },
+      {
+        "file": "w13-p032.jpg",
+        "bytes": 95847,
+        "page": 32
+      },
+      {
+        "file": "w13-p033.jpg",
+        "bytes": 96563,
+        "page": 33
+      },
+      {
+        "file": "w13-p034.jpg",
+        "bytes": 124814,
+        "page": 34
+      },
+      {
+        "file": "w13-p035.jpg",
+        "bytes": 73079,
+        "page": 35
+      },
+      {
+        "file": "w13-p036.jpg",
+        "bytes": 73079,
+        "page": 36
+      },
+      {
+        "file": "w13-p037.jpg",
+        "bytes": 97880,
+        "page": 37
+      },
+      {
+        "file": "w13-p038.jpg",
+        "bytes": 141863,
+        "page": 38
+      },
+      {
+        "file": "w13-p039.jpg",
+        "bytes": 112743,
+        "page": 39
+      },
+      {
+        "file": "w13-p040.jpg",
+        "bytes": 92936,
+        "page": 40
+      },
+      {
+        "file": "w13-p041.jpg",
+        "bytes": 90498,
+        "page": 41
+      },
+      {
+        "file": "w13-p042.jpg",
+        "bytes": 145101,
+        "page": 42
+      },
+      {
+        "file": "w13-p043.jpg",
+        "bytes": 98832,
+        "page": 43
+      },
+      {
+        "file": "w13-p044.jpg",
+        "bytes": 96715,
+        "page": 44
+      },
+      {
+        "file": "w13-p045.jpg",
+        "bytes": 107483,
+        "page": 45
+      },
+      {
+        "file": "w13-p046.jpg",
+        "bytes": 71748,
+        "page": 46
+      },
+      {
+        "file": "w13-p047.jpg",
+        "bytes": 134092,
+        "page": 47
+      },
+      {
+        "file": "w13-p048.jpg",
+        "bytes": 96251,
+        "page": 48
+      },
+      {
+        "file": "w13-p049.jpg",
+        "bytes": 101798,
+        "page": 49
+      },
+      {
+        "file": "w13-p050.jpg",
+        "bytes": 122392,
+        "page": 50
+      },
+      {
+        "file": "w13-p051.jpg",
+        "bytes": 144798,
+        "page": 51
+      },
+      {
+        "file": "w13-p052.jpg",
+        "bytes": 120864,
+        "page": 52
+      },
+      {
+        "file": "w13-p053.jpg",
+        "bytes": 121186,
+        "page": 53
+      },
+      {
+        "file": "w13-p054.jpg",
+        "bytes": 109479,
+        "page": 54
+      },
+      {
+        "file": "w13-p055.jpg",
+        "bytes": 154403,
+        "page": 55
+      },
+      {
+        "file": "w13-p056.jpg",
+        "bytes": 108716,
+        "page": 56
+      },
+      {
+        "file": "w13-p057.jpg",
+        "bytes": 117474,
+        "page": 57
+      },
+      {
+        "file": "w13-p058.jpg",
+        "bytes": 105817,
+        "page": 58
+      },
+      {
+        "file": "w13-p059.jpg",
+        "bytes": 107108,
+        "page": 59
+      },
+      {
+        "file": "w13-p060.jpg",
+        "bytes": 114061,
+        "page": 60
+      },
+      {
+        "file": "w13-p061.jpg",
+        "bytes": 129137,
+        "page": 61
+      },
+      {
+        "file": "w13-p062.jpg",
+        "bytes": 116499,
+        "page": 62
+      },
+      {
+        "file": "w13-p063.jpg",
+        "bytes": 98854,
+        "page": 63
+      },
+      {
+        "file": "w13-p064.jpg",
+        "bytes": 86512,
+        "page": 64
+      },
+      {
+        "file": "w13-p065.jpg",
+        "bytes": 95874,
+        "page": 65
+      },
+      {
+        "file": "w13-p066.jpg",
+        "bytes": 132530,
+        "page": 66
+      },
+      {
+        "file": "w13-p067.jpg",
+        "bytes": 99671,
+        "page": 67
+      },
+      {
+        "file": "w13-p068.jpg",
+        "bytes": 107901,
+        "page": 68
+      },
+      {
+        "file": "w13-p069.jpg",
+        "bytes": 94056,
+        "page": 69
+      },
+      {
+        "file": "w13-p070.jpg",
+        "bytes": 93392,
+        "page": 70
+      },
+      {
+        "file": "w13-p071.jpg",
+        "bytes": 122216,
+        "page": 71
+      },
+      {
+        "file": "w13-p072.jpg",
+        "bytes": 96835,
+        "page": 72
+      },
+      {
+        "file": "w13-p073.jpg",
+        "bytes": 120263,
+        "page": 73
+      },
+      {
+        "file": "w13-p074.jpg",
+        "bytes": 95242,
+        "page": 74
+      },
+      {
+        "file": "w13-p075.jpg",
+        "bytes": 93666,
+        "page": 75
+      },
+      {
+        "file": "w13-p076.jpg",
+        "bytes": 93317,
+        "page": 76
+      },
+      {
+        "file": "w13-p077.jpg",
+        "bytes": 110243,
+        "page": 77
+      },
+      {
+        "file": "w13-p078.jpg",
+        "bytes": 109048,
+        "page": 78
+      },
+      {
+        "file": "w13-p079.jpg",
+        "bytes": 93021,
+        "page": 79
+      },
+      {
+        "file": "w13-p080.jpg",
+        "bytes": 98103,
+        "page": 80
+      },
+      {
+        "file": "w13-p081.jpg",
+        "bytes": 93280,
+        "page": 81
+      },
+      {
+        "file": "w13-p082.jpg",
+        "bytes": 99301,
+        "page": 82
+      },
+      {
+        "file": "w13-p083.jpg",
+        "bytes": 103012,
+        "page": 83
+      },
+      {
+        "file": "w13-p084.jpg",
+        "bytes": 94726,
+        "page": 84
+      },
+      {
+        "file": "w13-p085.jpg",
+        "bytes": 97509,
+        "page": 85
+      },
+      {
+        "file": "w13-p086.jpg",
+        "bytes": 108113,
+        "page": 86
+      },
+      {
+        "file": "w13-p087.jpg",
+        "bytes": 94948,
+        "page": 87
+      },
+      {
+        "file": "w13-p088.jpg",
+        "bytes": 103340,
+        "page": 88
+      },
+      {
+        "file": "w13-p089.jpg",
+        "bytes": 110640,
+        "page": 89
+      },
+      {
+        "file": "w13-p090.jpg",
+        "bytes": 127460,
+        "page": 90
+      },
+      {
+        "file": "w13-p091.jpg",
+        "bytes": 97403,
+        "page": 91
+      },
+      {
+        "file": "w13-p092.jpg",
+        "bytes": 94400,
+        "page": 92
+      },
+      {
+        "file": "w13-p093.jpg",
+        "bytes": 94957,
+        "page": 93
+      },
+      {
+        "file": "w13-p094.jpg",
+        "bytes": 130832,
+        "page": 94
+      },
+      {
+        "file": "w13-p095.jpg",
+        "bytes": 105353,
+        "page": 95
+      },
+      {
+        "file": "w13-p096.jpg",
+        "bytes": 98644,
+        "page": 96
+      },
+      {
+        "file": "w13-p097.jpg",
+        "bytes": 102355,
+        "page": 97
+      },
+      {
+        "file": "w13-p098.jpg",
+        "bytes": 147999,
+        "page": 98
+      },
+      {
+        "file": "w13-p099.jpg",
+        "bytes": 85999,
+        "page": 99
+      },
+      {
+        "file": "w13-p100.jpg",
+        "bytes": 126296,
+        "page": 100
+      },
+      {
+        "file": "w13-p101.jpg",
+        "bytes": 96421,
+        "page": 101
+      },
+      {
+        "file": "w13-p102.jpg",
+        "bytes": 100913,
+        "page": 102
+      },
+      {
+        "file": "w13-p103.jpg",
+        "bytes": 121360,
+        "page": 103
+      },
+      {
+        "file": "w13-p104.jpg",
+        "bytes": 100667,
+        "page": 104
+      },
+      {
+        "file": "w13-p105.jpg",
+        "bytes": 101859,
+        "page": 105
+      },
+      {
+        "file": "w13-p106.jpg",
+        "bytes": 128926,
+        "page": 106
+      },
+      {
+        "file": "w13-p107.jpg",
+        "bytes": 107699,
+        "page": 107
+      },
+      {
+        "file": "w13-p108.jpg",
+        "bytes": 136213,
+        "page": 108
+      },
+      {
+        "file": "w13-p109.jpg",
+        "bytes": 97801,
+        "page": 109
+      },
+      {
+        "file": "w13-p110.jpg",
+        "bytes": 62849,
+        "page": 110
+      },
+      {
+        "file": "w13-p111.jpg",
+        "bytes": 99820,
+        "page": 111
+      },
+      {
+        "file": "w13-p112.jpg",
+        "bytes": 101699,
+        "page": 112
+      },
+      {
+        "file": "w13-p113.jpg",
+        "bytes": 101362,
+        "page": 113
+      },
+      {
+        "file": "w13-p114.jpg",
+        "bytes": 94198,
+        "page": 114
+      },
+      {
+        "file": "w13-p115.jpg",
+        "bytes": 81698,
+        "page": 115
+      },
+      {
+        "file": "w13-p116.jpg",
+        "bytes": 100864,
+        "page": 116
+      },
+      {
+        "file": "w13-p117.jpg",
+        "bytes": 75589,
+        "page": 117
+      },
+      {
+        "file": "w13-p118.jpg",
+        "bytes": 111078,
+        "page": 118
+      },
+      {
+        "file": "w13-p119.jpg",
+        "bytes": 108891,
+        "page": 119
+      },
+      {
+        "file": "w13-p120.jpg",
+        "bytes": 91817,
+        "page": 120
+      },
+      {
+        "file": "w13-p121.jpg",
+        "bytes": 96050,
+        "page": 121
+      },
+      {
+        "file": "w13-p122.jpg",
+        "bytes": 92937,
+        "page": 122
+      },
+      {
+        "file": "w13-p123.jpg",
+        "bytes": 88683,
+        "page": 123
+      },
+      {
+        "file": "w13-p124.jpg",
+        "bytes": 94171,
+        "page": 124
+      },
+      {
+        "file": "w13-p125.jpg",
+        "bytes": 94636,
+        "page": 125
+      },
+      {
+        "file": "w13-p126.jpg",
+        "bytes": 98693,
+        "page": 126
+      },
+      {
+        "file": "w13-p127.jpg",
+        "bytes": 100374,
+        "page": 127
+      },
+      {
+        "file": "w13-p128.jpg",
+        "bytes": 100485,
+        "page": 128
+      },
+      {
+        "file": "w13-p129.jpg",
+        "bytes": 132461,
+        "page": 129
+      },
+      {
+        "file": "w13-p130.jpg",
+        "bytes": 97517,
+        "page": 130
+      },
+      {
+        "file": "w13-p131.jpg",
+        "bytes": 100444,
+        "page": 131
+      },
+      {
+        "file": "w13-p132.jpg",
+        "bytes": 100354,
+        "page": 132
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20221201",
+    "source": "20220090-176-MM2711-revised.pdf",
+    "pages": 9,
+    "items": [
+      {
+        "file": "pp-20221201-p01.jpg",
+        "bytes": 167748,
+        "page": 1
+      },
+      {
+        "file": "pp-20221201-p02.jpg",
+        "bytes": 137485,
+        "page": 2
+      },
+      {
+        "file": "pp-20221201-p03.jpg",
+        "bytes": 97609,
+        "page": 3
+      },
+      {
+        "file": "pp-20221201-p04.jpg",
+        "bytes": 99128,
+        "page": 4
+      },
+      {
+        "file": "pp-20221201-p05.jpg",
+        "bytes": 100488,
+        "page": 5
+      },
+      {
+        "file": "pp-20221201-p06.jpg",
+        "bytes": 123168,
+        "page": 6
+      },
+      {
+        "file": "pp-20221201-p07.jpg",
+        "bytes": 97339,
+        "page": 7
+      },
+      {
+        "file": "pp-20221201-p08.jpg",
+        "bytes": 99765,
+        "page": 8
+      },
+      {
+        "file": "pp-20221201-p09.jpg",
+        "bytes": 102478,
+        "page": 9
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20230427",
+    "source": "20240118_2_2.pdf",
+    "pages": 10,
+    "items": [
+      {
+        "file": "pp-20230427-p01.jpg",
+        "bytes": 154044,
+        "page": 1
+      },
+      {
+        "file": "pp-20230427-p02.jpg",
+        "bytes": 44603,
+        "page": 2
+      },
+      {
+        "file": "pp-20230427-p03.jpg",
+        "bytes": 99411,
+        "page": 3
+      },
+      {
+        "file": "pp-20230427-p04.jpg",
+        "bytes": 99779,
+        "page": 4
+      },
+      {
+        "file": "pp-20230427-p05.jpg",
+        "bytes": 101847,
+        "page": 5
+      },
+      {
+        "file": "pp-20230427-p06.jpg",
+        "bytes": 102054,
+        "page": 6
+      },
+      {
+        "file": "pp-20230427-p07.jpg",
+        "bytes": 101297,
+        "page": 7
+      },
+      {
+        "file": "pp-20230427-p08.jpg",
+        "bytes": 102023,
+        "page": 8
+      },
+      {
+        "file": "pp-20230427-p09.jpg",
+        "bytes": 97017,
+        "page": 9
+      },
+      {
+        "file": "pp-20230427-p10.jpg",
+        "bytes": 99235,
+        "page": 10
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20231219",
+    "source": "20241014_3.pdf",
+    "pages": 6,
+    "items": [
+      {
+        "file": "pp-20231219-p01.jpg",
+        "bytes": 176398,
+        "page": 1
+      },
+      {
+        "file": "pp-20231219-p02.jpg",
+        "bytes": 48780,
+        "page": 2
+      },
+      {
+        "file": "pp-20231219-p03.jpg",
+        "bytes": 110625,
+        "page": 3
+      },
+      {
+        "file": "pp-20231219-p04.jpg",
+        "bytes": 106552,
+        "page": 4
+      },
+      {
+        "file": "pp-20231219-p05.jpg",
+        "bytes": 113124,
+        "page": 5
+      },
+      {
+        "file": "pp-20231219-p06.jpg",
+        "bytes": 115606,
+        "page": 6
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20240425",
+    "source": "20241010_2.pdf",
+    "pages": 10,
+    "items": [
+      {
+        "file": "pp-20240425-p01.jpg",
+        "bytes": 185019,
+        "page": 1
+      },
+      {
+        "file": "pp-20240425-p02.jpg",
+        "bytes": 48061,
+        "page": 2
+      },
+      {
+        "file": "pp-20240425-p03.jpg",
+        "bytes": 101093,
+        "page": 3
+      },
+      {
+        "file": "pp-20240425-p04.jpg",
+        "bytes": 101587,
+        "page": 4
+      },
+      {
+        "file": "pp-20240425-p05.jpg",
+        "bytes": 99685,
+        "page": 5
+      },
+      {
+        "file": "pp-20240425-p06.jpg",
+        "bytes": 100123,
+        "page": 6
+      },
+      {
+        "file": "pp-20240425-p07.jpg",
+        "bytes": 105215,
+        "page": 7
+      },
+      {
+        "file": "pp-20240425-p08.jpg",
+        "bytes": 104845,
+        "page": 8
+      },
+      {
+        "file": "pp-20240425-p09.jpg",
+        "bytes": 100261,
+        "page": 9
+      },
+      {
+        "file": "pp-20240425-p10.jpg",
+        "bytes": 106174,
+        "page": 10
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20241216",
+    "source": "20250326_3.pdf",
+    "pages": 10,
+    "items": [
+      {
+        "file": "pp-20241216-p01.jpg",
+        "bytes": 184615,
+        "page": 1
+      },
+      {
+        "file": "pp-20241216-p02.jpg",
+        "bytes": 49847,
+        "page": 2
+      },
+      {
+        "file": "pp-20241216-p03.jpg",
+        "bytes": 103524,
+        "page": 3
+      },
+      {
+        "file": "pp-20241216-p04.jpg",
+        "bytes": 100366,
+        "page": 4
+      },
+      {
+        "file": "pp-20241216-p05.jpg",
+        "bytes": 97488,
+        "page": 5
+      },
+      {
+        "file": "pp-20241216-p06.jpg",
+        "bytes": 98223,
+        "page": 6
+      },
+      {
+        "file": "pp-20241216-p07.jpg",
+        "bytes": 102176,
+        "page": 7
+      },
+      {
+        "file": "pp-20241216-p08.jpg",
+        "bytes": 101871,
+        "page": 8
+      },
+      {
+        "file": "pp-20241216-p09.jpg",
+        "bytes": 98208,
+        "page": 9
+      },
+      {
+        "file": "pp-20241216-p10.jpg",
+        "bytes": 108340,
+        "page": 10
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20250502",
+    "source": "20250709_1_2.pdf",
+    "pages": 10,
+    "items": [
+      {
+        "file": "pp-20250502-p01.jpg",
+        "bytes": 153398,
+        "page": 1
+      },
+      {
+        "file": "pp-20250502-p02.jpg",
+        "bytes": 50570,
+        "page": 2
+      },
+      {
+        "file": "pp-20250502-p03.jpg",
+        "bytes": 123216,
+        "page": 3
+      },
+      {
+        "file": "pp-20250502-p04.jpg",
+        "bytes": 97332,
+        "page": 4
+      },
+      {
+        "file": "pp-20250502-p05.jpg",
+        "bytes": 112071,
+        "page": 5
+      },
+      {
+        "file": "pp-20250502-p06.jpg",
+        "bytes": 101054,
+        "page": 6
+      },
+      {
+        "file": "pp-20250502-p07.jpg",
+        "bytes": 99463,
+        "page": 7
+      },
+      {
+        "file": "pp-20250502-p08.jpg",
+        "bytes": 108659,
+        "page": 8
+      },
+      {
+        "file": "pp-20250502-p09.jpg",
+        "bytes": 113539,
+        "page": 9
+      },
+      {
+        "file": "pp-20250502-p10.jpg",
+        "bytes": 121989,
+        "page": 10
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20251212",
+    "source": "20260211_2_3.pdf",
+    "pages": 10,
+    "items": [
+      {
+        "file": "pp-20251212-p01.jpg",
+        "bytes": 189885,
+        "page": 1
+      },
+      {
+        "file": "pp-20251212-p02.jpg",
+        "bytes": 55905,
+        "page": 2
+      },
+      {
+        "file": "pp-20251212-p03.jpg",
+        "bytes": 109353,
+        "page": 3
+      },
+      {
+        "file": "pp-20251212-p04.jpg",
+        "bytes": 101242,
+        "page": 4
+      },
+      {
+        "file": "pp-20251212-p05.jpg",
+        "bytes": 102735,
+        "page": 5
+      },
+      {
+        "file": "pp-20251212-p06.jpg",
+        "bytes": 98232,
+        "page": 6
+      },
+      {
+        "file": "pp-20251212-p07.jpg",
+        "bytes": 102246,
+        "page": 7
+      },
+      {
+        "file": "pp-20251212-p08.jpg",
+        "bytes": 103821,
+        "page": 8
+      },
+      {
+        "file": "pp-20251212-p09.jpg",
+        "bytes": 96628,
+        "page": 9
+      },
+      {
+        "file": "pp-20251212-p10.jpg",
+        "bytes": 97648,
+        "page": 10
+      }
+    ]
+  },
+  {
+    "prefix": "pp-20260427",
+    "source": "20260715_2_2.pdf",
+    "pages": 9,
+    "items": [
+      {
+        "file": "pp-20260427-p01.jpg",
+        "bytes": 165663,
+        "page": 1
+      },
+      {
+        "file": "pp-20260427-p02.jpg",
+        "bytes": 114132,
+        "page": 2
+      },
+      {
+        "file": "pp-20260427-p03.jpg",
+        "bytes": 97795,
+        "page": 3
+      },
+      {
+        "file": "pp-20260427-p04.jpg",
+        "bytes": 101117,
+        "page": 4
+      },
+      {
+        "file": "pp-20260427-p05.jpg",
+        "bytes": 96053,
+        "page": 5
+      },
+      {
+        "file": "pp-20260427-p06.jpg",
+        "bytes": 98575,
+        "page": 6
+      },
+      {
+        "file": "pp-20260427-p07.jpg",
+        "bytes": 104594,
+        "page": 7
+      },
+      {
+        "file": "pp-20260427-p08.jpg",
+        "bytes": 99181,
+        "page": 8
+      },
+      {
+        "file": "pp-20260427-p09.jpg",
+        "bytes": 122212,
+        "page": 9
+      }
+    ]
+  }
+]

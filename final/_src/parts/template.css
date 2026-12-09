@@ -1,0 +1,36 @@
+/* Light palette aligned with the COMP3211 revision pages. */
+:root {
+  color-scheme: light;
+  --bg: #f2f4f7;
+  --card: #fff;
+  --ink: #15202b;
+  --muted: #566273;
+  --line: #d2d9e1;
+  --accent: #bf4a14;
+  --blue: #d9efee;
+}
+a { color: #0b7472 }
+nav a.active { background: #d9efee; border-color: #80b9b6; color: #075b59 }
+.topic-part { border: 1px solid var(--line) }
+.topic-part > section { margin-top: 22px; background: var(--card) }
+.study-key, .paper-decode, .grading, .concept-minute {
+  padding: 0.7rem 0.9rem; margin: 0.85rem 0; border: 1px solid var(--line);
+  border-left: 4px solid #0b7472; border-radius: 8px; background: #f3f9f8;
+}
+.study-key, .concept-minute { border-left-color: #bf4a14; background: #fcf0e7 }
+.grading h4, .paper-decode h4, .study-key h4 { margin: 0 0 .35rem }
+.study-key p, .grading p { margin: .25rem 0 }
+.paper-fold { background: #f4f6ff; border-color: #babfe0 }
+.paper-fold summary { color: #373e87 }
+.figure-zoom { border: 0; background: transparent; padding: 0; display: block; width: 100%; cursor: zoom-in }
+.figure-zoom:focus-visible { outline: 3px solid #0b7472; outline-offset: 3px; border-radius: 8px }
+.fill-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem }
+.fill-grid .fill { min-width: 0; margin: 0 }
+.fill-grid input { max-width: 100% }
+.feedback ul { padding-left: 1.3rem }
+.reason-original { background: #fff }
+svg { max-width: 100%; height: auto }
+#tf-practice { margin-top: 1.25rem }
+@media (max-width: 540px) {
+  .fill-grid { grid-template-columns: minmax(0,1fr) }
+}
