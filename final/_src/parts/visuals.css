@@ -1,0 +1,40 @@
+.memory-figure {
+  max-width: 540px;
+  margin: 1rem auto 1.25rem;
+  padding: clamp(.55rem, 2vw, .95rem);
+  border: 1px solid #cbdde6;
+  border-radius: 18px;
+  background: #f7fbfd;
+}
+.memory-figure figcaption {
+  margin: 0 0 .55rem;
+  text-align: left;
+  font-size: .95rem;
+  color: #26394c;
+}
+.memory-figure .memory-svg {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  overflow: hidden;
+}
+.memory-takeaway {
+  margin: .6rem .1rem 0;
+  font-size: .92rem;
+  line-height: 1.55;
+  color: #435b6f;
+}
+.visual-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: .45rem 1rem;
+  padding: 0;
+  list-style: none;
+}
+.visual-links a {
+  display: block;
+  padding: .58rem .7rem;
+  border: 1px solid #cbdde6;
+  border-radius: 10px;
+  background: #f7fbfd;
+}

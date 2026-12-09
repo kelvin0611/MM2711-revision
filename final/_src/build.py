@@ -83,6 +83,26 @@ index=(FRAG/'index-base.html').read_text().replace('79 個','80 個').replace('7
 index=index.replace('<section id="prediction">',review_prediction()+'<section id="prediction">')
 index=index.replace('老師 R29–31 提供 macro essay 示範；同期最近卷幾乎同題','老師以舊題示範答法並話示例不原題再出；保留六項概念，改練 micro／macro case')
 index=index.replace('老師 R29–31 提供 macro essay 示範','老師口頭 Review 示範 macro essay')
+visual_topics = [
+ (1, 'need-want-demand', 'Need／Want／Demand'),
+ (2, 'bcg-matrix', 'BCG 四格'),
+ (3, 'micro-macro', 'Micro／Macro environment'),
+ (4, 'buying-behaviour', '四類購買行為'),
+ (5, 'rebuy-situations', '三類 B2B 採購'),
+ (7, 'stdp', 'STDP 四步'),
+ (8, 'service-traits', '服務四特徵'),
+ (8, 'plc-curve', 'Product Life Cycle'),
+ (9, 'communication', '傳訊流程'),
+ (10, 'pricing-boundaries', '價格下限與上限'),
+ (11, 'distribution', 'Direct／Indirect channel'),
+ (13, 'research', 'Research 方法與資料'),
+]
+visual_links = ''.join(
+ f'<li><a href="{week_page[week]}#visual-{slug}">W{week} · {esc(label)}</a></li>'
+ for week, slug, label in visual_topics)
+visual_index = ('<section id="visual-notes" class="no-track"><h2>圖解速溫</h2>'
+                '<ul class="visual-links">' + visual_links + '</ul></section>')
+index = index.replace('<section id="prediction">', visual_index + '<section id="prediction">', 1)
 index+=overview_extra()+(FRAG/'rev-P6.html').read_text()+cross_quiz()+(FRAG/'mock1.html').read_text()
 body['index.html']=index
 body['mock2.html']=review_prediction()+revised_mock((FRAG/'mock2.html').read_text())
@@ -104,6 +124,7 @@ css=(FRAG/'style.css').read_text()
 css=css.replace('.minute::before{content:"一分鐘重點 · ";font-weight:800}','')
 css+='\n.slide-fold{background:#f3f7fb;border-style:dashed}.slide-fold summary{color:#365b80}.slide-fold figure{margin:10px 0 0}.warn{background:#fff2e8;border-left:4px solid #BF4A14;padding:12px;border-radius:8px;margin:10px 0}.table-wrap{max-width:100%;overflow-x:auto}.explain{color:#334e68}.past,.pastpaper{border-left:3px solid #c66c3e}.card.revision{border-top:2px solid #c3d8ea}'
 css+=(FRAG/'template.css').read_text()
+visual_css=(FRAG/'visuals.css').read_text()
 katex_css=(FRAG/'katex-offline.css').read_text()
 katex_js=(FRAG/'katex-offline.js').read_text()
 js=(FRAG/'app.js').read_text()
@@ -116,7 +137,7 @@ for name,short,title,eyebrow,desc,weeks in pages:
   i=[p[0] for p in pages].index(name);footer=f'<a href="{pages[i-1][0]}">← {esc(pages[i-1][1])}</a> <a href="{pages[i+1][0]}">{esc(pages[i+1][1])} →</a>'
  document=f'''<!doctype html>
 <html lang="yue-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F2F4F7"><title>{esc(title)} | MM2711</title>
-<style>{css}</style>
+<style>{css}{visual_css if weeks or name=='index.html' else ""}</style>
 <style>{katex_css}</style>
 <script>{katex_js}</script>
 </head><body data-page="{name}" data-layout="{"topic" if weeks else "overview"}"><header class="top"><div class="top-inner"><div class="brandrow"><a href="index.html" class="brand">MM2711 <small>FINAL STUDY PACK</small></a><div class="progresslabel" data-progress-text>0 / {len(keys)} sections</div></div><div class="progressbar"><span data-progress-bar></span></div><nav aria-label="網站頁面">{nav}</nav></div></header>

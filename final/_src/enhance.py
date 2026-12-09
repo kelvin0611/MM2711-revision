@@ -1,5 +1,6 @@
 """Format the existing MM2711 notes for the nine-section revision template."""
 from collections import defaultdict
+from visuals import visual_notes
 from html import escape, unescape
 from pathlib import Path
 import re
@@ -235,6 +236,7 @@ def topic_page(raw, weeks, by_image, seen_papers):
                 groups['fill'].append(''.join(mixed))
         if group=='notes':
             body=concept_cards(body)
+            body=body.replace("</h2>", "</h2>"+visual_notes(week), 1)
         if group=='past':
             body=past_cards(body,by_image,seen_papers)
         if group=='exam':
